@@ -10,22 +10,23 @@
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { menu.classList.remove('open'); }); });
   }
 
-  // ── Skins: "irl" (skin-irl.css, the look of irl.ing; the default) and "studio" (portfolio.css) ──
-  // Pages ship with <html data-skin="irl">; the head script removes it before first paint for
-  // visitors who chose studio (saved, or ?skin=studio). This adds the nav switch and the two
-  // touches the irl skin shows (hidden in studio).
+  // ── Skins: "def" (skin-def.css, the look of DEF at def.social, formerly irl.ing; the default)
+  // and "studio" (portfolio.css). Pages ship with <html data-skin="def">; the head script removes
+  // it before first paint for visitors who chose studio (saved, or ?skin=studio), and reads the
+  // old "irl" value as "def". This adds the nav switch and the two touches the def skin shows
+  // (hidden in studio).
   var root = document.documentElement;
-  function skinIsIrl() { return root.getAttribute('data-skin') === 'irl'; }
+  function skinIsDef() { return root.getAttribute('data-skin') === 'def'; }
   var skinBtn = null;
   function syncSkinBtn() {
     if (!skinBtn) return;
-    var irl = skinIsIrl(), label = irl ? 'Switch to the studio skin' : 'Switch to the irl skin';
-    skinBtn.querySelector('span').innerHTML = irl ? 'studio<span class="w"> skin</span>' : 'irl<span class="w"> skin</span>';
+    var on = skinIsDef(), label = on ? 'Switch to the studio skin' : 'Switch to the def skin';
+    skinBtn.querySelector('span').innerHTML = on ? 'studio<span class="w"> skin</span>' : 'def<span class="w"> skin</span>';
     skinBtn.setAttribute('aria-label', label); skinBtn.title = label;
   }
-  function setSkin(irl) {
-    if (irl) root.setAttribute('data-skin', 'irl'); else root.removeAttribute('data-skin');
-    try { localStorage.setItem('skin', irl ? 'irl' : 'studio'); } catch (e) {}
+  function setSkin(on) {
+    if (on) root.setAttribute('data-skin', 'def'); else root.removeAttribute('data-skin');
+    try { localStorage.setItem('skin', on ? 'def' : 'studio'); } catch (e) {}
     if (/[?&]skin=/.test(location.search)) {
       try { var u = new URL(location.href); u.searchParams.delete('skin'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (e) {}
     }
@@ -39,12 +40,12 @@
     skinBtn = document.createElement('button');
     skinBtn.type = 'button'; skinBtn.className = 'skin-toggle';
     skinBtn.innerHTML = '<i aria-hidden="true"></i><span></span>';
-    skinBtn.addEventListener('click', function () { setSkin(!skinIsIrl()); });
+    skinBtn.addEventListener('click', function () { setSkin(!skinIsDef()); });
     navWrap.appendChild(skinBtn);
     syncSkinBtn();
   }
-  // irl.ing ends its big lines on a red record dot: mark the closing period of each page
-  // title, or add one (shown only in the irl skin) where the title has none.
+  // DEF ends its big lines on a red record dot: mark the closing period of each page
+  // title, or add one (shown only in the def skin) where the title has none.
   document.querySelectorAll('main h1').forEach(function (h) {
     if (h.closest('.bm')) return;
     var walk = document.createTreeWalker(h, NodeFilter.SHOW_TEXT), last = null, n;
@@ -259,7 +260,8 @@
     });
   }
   function closeSite() { if (!micro) return; micro.classList.remove('open'); lockScroll(false); if (history.replaceState && /#site=/.test(location.hash)) history.replaceState(null, '', location.pathname); }
-  function openFromHash() { var m = location.hash.match(/#site=([\w-]+)/); if (m) openSite(m[1]); }
+  // IRL became DEF: links shared as #site=irl still open its micro-page
+  function openFromHash() { var m = location.hash.match(/#site=([\w-]+)/); if (m) openSite(m[1] === 'irl' ? 'def' : m[1]); }
 
   // ── Art lightbox ──
   var lb, lbList = [], lbIdx = 0;
