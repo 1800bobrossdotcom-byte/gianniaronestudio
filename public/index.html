@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-skin="irl">
+<html lang="en" data-skin="def">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,9 +12,9 @@
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://www.gianniarone.com/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <script>(function(){var s=null;try{s=new URLSearchParams(location.search).get("skin")}catch(e){}try{if(s==="irl"||s==="studio")localStorage.setItem("skin",s);else s=localStorage.getItem("skin")}catch(e){}if(s==="studio")document.documentElement.removeAttribute("data-skin")})();</script>
+  <script>(function(){var s=null;try{s=new URLSearchParams(location.search).get("skin")}catch(e){}if(s==="irl")s="def";try{if(s==="def"||s==="studio")localStorage.setItem("skin",s);else s=localStorage.getItem("skin")}catch(e){}if(s==="studio")document.documentElement.removeAttribute("data-skin")})();</script>
   <link rel="stylesheet" href="/portfolio.css">
-  <link rel="stylesheet" href="/skin-irl.css">
+  <link rel="stylesheet" href="/skin-def.css">
 </head>
 <body>
 <header class="nav">
@@ -133,7 +133,7 @@
         <div><h3>Now</h3><p>Director of Digital Operations at Evolution24 Properties: web, social, email, photo, video and brand across eleven properties.</p></div>
         <div><h3>Then</h3><p>Warner Music Group, CauseForce, seven years at Fullscreen, The Many, Project X, XX Artists. Senior motion designer and editor.</p></div>
         <div><h3>Awards</h3><p>Webby (Disney / Fox, Spies in Disguise), Bronze Clio (Venom), two Shorty Awards (Mixwell, AMC), APENFT Dream Fund. 1B+ GIPHY views.</p></div>
-        <div><h3>Built</h3><p>IRL, the no-algorithm social network, with post-quantum TLS and formally checked anti-bot rules. Round24, cbuy, Faraday, Glitch Pixel Studio, This Is An Art Gallery, and the Evolution24 property ecosystem: charlottesquareroc.com, the corporate site, workspace email and lead routing.</p></div>
+        <div><h3>Built</h3><p>DEF, the no-algorithm social network, with post-quantum TLS and formally checked anti-bot rules. Round24, cbuy, Faraday, Glitch Pixel Studio, This Is An Art Gallery, and the Evolution24 property ecosystem: charlottesquareroc.com, the corporate site, workspace email and lead routing.</p></div>
       </div>
     </div>
   </section>
@@ -145,7 +145,7 @@
       <div class="big">Let's make <a href="mailto:gianniaronestudio@gmail.com">something loud.</a></div>
       <div class="links">
         <a href="mailto:gianniaronestudio@gmail.com">gianniaronestudio@gmail.com</a>
-        <a href="https://irl.ing/@lovebeing" target="_blank" rel="noopener">IRL</a>
+        <a href="https://def.social/@lovebeing" target="_blank" rel="noopener">DEF</a>
         <a href="https://vimeo.com/uaawtf" target="_blank" rel="noopener">Vimeo</a>
         <a href="https://soundcloud.com/v-i-s-i-t-o-r" target="_blank" rel="noopener">SoundCloud</a>
         <a href="https://www.instagram.com/gianniarone/" target="_blank" rel="noopener">Instagram</a>
@@ -200,7 +200,7 @@
 
   GA.loadSites().then(function (sites) {
     var el = document.getElementById('sitepick');
-    ['irl', 'charlotte-square', 'round24'].forEach(function (id) { var s = sites.find(function (x) { return x.id === id; }); if (s) el.appendChild(GA.scard(s, true)); });
+    ['def', 'charlotte-square', 'round24'].forEach(function (id) { var s = sites.find(function (x) { return x.id === id; }); if (s) el.appendChild(GA.scard(s, true)); });
     GA.observeReveals(el);
   });
 })();
