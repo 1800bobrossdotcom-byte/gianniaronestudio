@@ -288,7 +288,6 @@
 [data-skin="def"] .elsewhere span { font: 400 11px/1.6 var(--def); letter-spacing: .1em; text-transform: uppercase; color: var(--meta); }
 [data-skin="def"] .def-add { border-top-color: var(--line); }
 [data-skin="def"] .def-add p { font-size: 16.5px; color: var(--fg-2); }
-[data-skin="def"] .pgp-note { font-size: 11px; letter-spacing: .06em; color: var(--fg-2); }
 
 /* ── The feed ends ── */
 [data-skin="def"] .caught-up-wrap { display: block; padding-top: 22px; padding-bottom: clamp(66px, 9vw, 110px); }
