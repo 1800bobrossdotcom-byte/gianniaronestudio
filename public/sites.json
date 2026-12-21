@@ -72,15 +72,15 @@
    "mobile": "/img/sites/full/def-mobile.jpg?v=bcab6dd4"
   },
   {
-   "id": "round24",
-   "name": "Round24",
+   "id": "caliper",
+   "name": "Caliper",
    "tagline": "Property ops, around the clock.",
    "url": "https://round24.app",
    "domain": "round24.app",
    "role": "Founder · Product",
    "year": "2025 –",
    "accent": "#1c1c1c",
-   "description": "The maintenance platform that measures the labor. Every hour, receipt and door reconciled automatically: Round24 turns the pay logs, rent rolls and P&L sheets a crew and office keep by hand into one connected, encrypted ledger, and gives residents a way in, so the whole building runs on one system. Built out of my own time in the field, with offline photo and receipt capture for techs with no signal in a basement. Live in beta.",
+   "description": "The maintenance platform that measures the labor. Every hour, receipt and door reconciled automatically: Caliper turns the pay logs, rent rolls and P&L sheets a crew and office keep by hand into one connected, encrypted ledger, and gives residents a way in, so the whole building runs on one system. Built out of my own time in the field, with offline photo and receipt capture for techs with no signal in a basement. Live in beta.",
    "tags": [
     "React",
     "Vite PWA",
