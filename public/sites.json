@@ -74,24 +74,24 @@
   {
    "id": "caliper",
    "name": "Caliper",
-   "tagline": "Property ops, around the clock.",
-   "url": "https://round24.app",
-   "domain": "round24.app",
+   "tagline": "Labor, measured true.",
+   "url": "https://caliper.solutions",
+   "domain": "caliper.solutions",
    "role": "Founder · Product",
    "year": "2025 –",
-   "accent": "#1c1c1c",
-   "description": "The maintenance platform that measures the labor. Every hour, receipt and door reconciled automatically: Caliper turns the pay logs, rent rolls and P&L sheets a crew and office keep by hand into one connected, encrypted ledger, and gives residents a way in, so the whole building runs on one system. Built out of my own time in the field, with offline photo and receipt capture for techs with no signal in a basement. Live in beta.",
+   "accent": "#f2561d",
+   "description": "The maintenance platform that measures the labor. Crews clock in with a geofenced, hands-free timer and snap receipts; every hour and dollar lands on the building and unit it was spent on, and per-door P&L, forecasts and statements assemble themselves. Voice-driven, offline-safe and mobile-first for people who never had software, with Excel-native onboarding and Rent Manager sync. Three products on one spine: Caliper Pro for maintenance companies, Caliper Enterprise for office parks and towers, and Caliper Community for residents. Pay data and identity fields are encrypted with per-org keys (AES-256 + KMS), and row-level security scopes every read and write. Built out of my own time in the field, it runs a real multi-building maintenance operation in private beta.",
    "tags": [
-    "React",
-    "Vite PWA",
-    "Postgres",
+    "Per-door P&L",
+    "Geofenced timers",
+    "Voice work orders",
+    "AES-256 + KMS",
     "Row-level security",
-    "AES-256-GCM",
-    "Vercel"
+    "Rent Manager sync"
    ],
-   "shot": "/img/sites/round24.jpg",
-   "full": "/img/sites/full/round24.jpg",
-   "mobile": "/img/sites/full/round24-mobile.jpg"
+   "shot": "/img/sites/caliper.jpg?v=238a6ce3",
+   "full": "/img/sites/full/caliper.jpg?v=6bfd1457",
+   "mobile": "/img/sites/full/caliper-mobile.jpg?v=c27553df"
   },
   {
    "id": "bastion",
