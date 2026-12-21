@@ -133,7 +133,7 @@
         <div><h3>Now</h3><p>Director of Digital Operations at Evolution24 Properties: web, social, email, photo, video and brand across eleven properties.</p></div>
         <div><h3>Then</h3><p>Warner Music Group, CauseForce, seven years at Fullscreen, The Many, Project X, XX Artists. Senior motion designer and editor.</p></div>
         <div><h3>Awards</h3><p>Webby (Disney / Fox, Spies in Disguise), Bronze Clio (Venom), two Shorty Awards (Mixwell, AMC), APENFT Dream Fund. 1B+ GIPHY views.</p></div>
-        <div><h3>Built</h3><p>DEF, the no-algorithm social network, with post-quantum TLS and formally checked anti-bot rules. Round24, cbuy, Faraday, Glitch Pixel Studio, This Is An Art Gallery, and the Evolution24 property ecosystem: charlottesquareroc.com, the corporate site, workspace email and lead routing.</p></div>
+        <div><h3>Built</h3><p>DEF, the no-algorithm social network, with post-quantum TLS and formally checked anti-bot rules. Caliper, cbuy, Faraday, Glitch Pixel Studio, This Is An Art Gallery, and the Evolution24 property ecosystem: charlottesquareroc.com, the corporate site, workspace email and lead routing.</p></div>
       </div>
     </div>
   </section>
@@ -200,7 +200,7 @@
 
   GA.loadSites().then(function (sites) {
     var el = document.getElementById('sitepick');
-    ['def', 'charlotte-square', 'round24'].forEach(function (id) { var s = sites.find(function (x) { return x.id === id; }); if (s) el.appendChild(GA.scard(s, true)); });
+    ['def', 'charlotte-square', 'caliper'].forEach(function (id) { var s = sites.find(function (x) { return x.id === id; }); if (s) el.appendChild(GA.scard(s, true)); });
     GA.observeReveals(el);
   });
 })();
