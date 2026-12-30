@@ -30,6 +30,14 @@ Shared styling is `public/portfolio.css`; shared behaviour (nav, reveal animatio
 | `public/art.json` | Art page, home art picks, gallery "digital" items | Edit by hand; assets in `public/img/art/` |
 | `public/music.json` | Music page | Edit by hand; artwork in `public/img/music/` |
 
+## Search and image tagging
+
+```sh
+npm run seo   # needs exiftool for the embedded metadata step; safe to re-run
+```
+
+`scripts/seo/build.mjs` writes alt text for videos, renames new images to `gianni-arone-<what it is>-<id>` (adding a permanent redirect to `vercel.json`), embeds creator and description in the image files, and rebuilds the page head tags, structured data, static gallery cards, `sitemap.xml` and `robots.txt`. **Run it after `sync-vimeo`, `sync-soundcloud` or any edit to the JSON files.** New art needs a hand-written `alt` in `art.json` (say what is in the picture, end with "by Gianni Arone"). Page titles live in the script; page descriptions live in each page. Copyright is only claimed on Gianni's own art, and team credits are spelled out in `CREDIT`.
+
 ## Video playback
 
 Only videos whose Vimeo privacy allows embedding **anywhere** play on the site. The rest show a "Vimeo ↗" badge and open on vimeo.com. To make everything play on-site: Vimeo → Videos → select all → Privacy → *Where can this be embedded?* → Anywhere (or add gianniarone.com to the allowed domains).

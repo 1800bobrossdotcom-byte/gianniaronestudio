@@ -13,7 +13,7 @@
  * Note: only videos whose Vimeo privacy allows embedding "anywhere" will
  * play inline on the site. The rest link out to vimeo.com.
  */
-import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, access, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -71,7 +71,9 @@ async function main() {
   const videos = [];
   for (const v of raw) {
     const prev = byId.get(v.id) || {};
-    const thumbFile = path.join(THUMB_DIR, `${v.id}.jpg`);
+    // scripts/seo/build.mjs renames thumbs but keeps the video id in the name
+    const named = (await readdir(THUMB_DIR)).find(f => f.includes(String(v.id)));
+    const thumbFile = path.join(THUMB_DIR, named || `${v.id}.jpg`);
     const large = v.thumbnail_large || '';
     if (!(await exists(thumbFile)) && large) {
       const candidates = [large.replace('_640', '_960x540'), large];
@@ -99,7 +101,8 @@ async function main() {
       embeddable: v.embed_privacy === 'anywhere' || v.embed_privacy === 'approved',
       category,
       featured: prev.featured ?? null,
-      thumb: (await exists(thumbFile)) ? `/img/video/${v.id}.jpg` : null,
+      thumb: (await exists(thumbFile)) ? `/img/video/${path.basename(thumbFile)}` : null,
+      ...(prev.alt ? { alt: prev.alt } : {}),
       remoteThumb: large,
       url: v.url,
     });

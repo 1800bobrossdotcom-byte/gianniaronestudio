@@ -69,6 +69,16 @@
   function fmtDur(s) { s = Math.round(s || 0); var m = Math.floor(s / 60), r = s % 60; return m + ':' + (r < 10 ? '0' : '') + r; }
   function esc(str) { return String(str == null ? '' : str).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function el(html) { var t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstChild; }
+  // Every gallery ships as static HTML (written by scripts/seo/build.mjs) so its images and their
+  // alt text are in the page source. Once the data arrives the live cards take its place.
+  // One that is already on screen swaps in place (.was-static) instead of fading in again.
+  function live(node) {
+    if (!node || !node.hasAttribute('data-static')) return node;
+    node.removeAttribute('data-static'); node.innerHTML = '';
+    if (node.getBoundingClientRect().top < window.innerHeight) node.classList.add('was-static');
+    return node;
+  }
+  function siteAlt(s, what) { return s.name + (what || ' website') + ', by Gianni Arone'; }
   function getJSON(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }); }
   var CAT_LABEL = { reels: 'Reel', spots: 'Spot', entertainment: 'Entertainment', music: 'Music video', art: 'Art' };
   function playerUrl(id, autoplay) { return 'https://player.vimeo.com/video/' + id + '?title=0&byline=0&portrait=0&dnt=1' + (autoplay ? '&autoplay=1' : ''); }
@@ -79,7 +89,7 @@
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 }) : null;
   function observeReveals(root) {
-    (root || document).querySelectorAll('.reveal:not(.in)').forEach(function (n) { revealIO ? revealIO.observe(n) : n.classList.add('in'); });
+    (root || document).querySelectorAll('.reveal:not(.in)').forEach(function (n) { if (n.closest('[data-static]')) return; revealIO ? revealIO.observe(n) : n.classList.add('in'); });
   }
 
   // ── Lazy media (videos/images with data-src) ──
@@ -105,17 +115,19 @@
   // A looping clip. MP4 first (smallest, plays everywhere that matters), WebM as a
   // fallback for browsers built without H.264, and finally a still/animated image if
   // neither decodes. `alt` is an image URL used for that last fallback.
-  function loopHTML(src, poster, cls, alt) {
+  // `label` describes the clip; the poster <img> inside is what image search and old browsers read.
+  function loopHTML(src, poster, cls, alt, label) {
     var webm = /\.mp4$/.test(src) && src.indexOf('giphy.com') < 0 ? src.replace(/\.mp4$/, '.webm') : null;
     return '<video class="' + (cls || '') + '" muted loop playsinline preload="none" data-src="' + esc(src) + '"' +
       (webm ? ' data-webm="' + esc(webm) + '"' : '') +
       (alt ? ' data-fallback="' + esc(alt) + '"' : '') +
-      (poster ? ' poster="' + esc(poster) + '"' : '') + '></video>';
+      (poster ? ' poster="' + esc(poster) + '"' : '') + (label ? ' role="img" aria-label="' + esc(label) + '"' : '') + '>' +
+      (poster && label ? '<img loading="lazy" src="' + esc(poster) + '" alt="' + esc(label) + '">' : '') + '</video>';
   }
   function videoFailed(v) {
     if (v.dataset.webm && v.src !== v.dataset.webm) { v.src = v.dataset.webm; v.load(); var p = v.play(); if (p && p.catch) p.catch(function () {}); return; }
     var alt = v.dataset.fallback || v.poster;
-    if (alt) { var img = document.createElement('img'); img.src = alt; img.alt = ''; img.loading = 'lazy'; if (v.className) img.className = v.className; if (v.parentNode) v.parentNode.replaceChild(img, v); }
+    if (alt) { var img = document.createElement('img'); img.src = alt; img.alt = v.getAttribute('aria-label') || ''; img.loading = 'lazy'; if (v.className) img.className = v.className; if (v.parentNode) v.parentNode.replaceChild(img, v); }
   }
 
   // ── Video data + cards ──
@@ -130,7 +142,7 @@
     a.href = v.url; a.dataset.id = v.id; a.dataset.category = v.category;
     if (!v.embeddable) { a.target = '_blank'; a.rel = 'noopener'; }
     a.innerHTML =
-      '<div class="media"><img loading="lazy" decoding="async" src="' + esc(thumb) + '" alt="">' +
+      '<div class="media"><img loading="lazy" decoding="async" src="' + esc(thumb) + '" alt="' + esc(v.alt || v.title) + '">' +
         '<div class="play"><div class="playbtn">&#9654;</div></div>' +
         '<span class="dur">' + fmtDur(v.duration) + '</span>' +
         (v.embeddable ? '' : '<span class="badge right white">Vimeo ↗</span>') +
@@ -192,7 +204,7 @@
     a.className = 'tile scard reveal' + (feature ? ' sfeature' : '');
     a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; a.dataset.site = s.id;
     a.innerHTML =
-      '<div class="media"><img loading="lazy" decoding="async" src="' + esc(s.shot) + '" alt="' + esc(s.name) + '">' +
+      '<div class="media"><img loading="lazy" decoding="async" src="' + esc(s.shot) + '" alt="' + esc(siteAlt(s)) + '">' +
         (s.pendingDomain ? '<span class="badge">Custom domain soon</span>' : '') +
         '<span class="btn sm yellow open">Open micro-page ↗</span></div>' +
       '<div class="body"><div class="row"><h3>' + esc(s.name) + '</h3><span class="domain">' + esc(s.domain) + '</span></div>' +
@@ -235,8 +247,8 @@
       micro.querySelectorAll('.info [data-step]').forEach(function (b) { b.addEventListener('click', function () { stepSite(+b.dataset.step); }); });
       micro.querySelector('.stage').innerHTML =
         '<div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url">' + esc(s.domain) + '</span></div>' +
-        '<div class="scroller"><img src="' + esc(s.full || s.shot) + '" alt="' + esc(s.name) + ' full page"></div><div class="hint">Scroll the page ↓</div></div>' +
-        (s.mobile ? '<div class="phone"><img src="' + esc(s.mobile) + '" alt=""></div>' : '');
+        '<div class="scroller"><img src="' + esc(s.full || s.shot) + '" alt="' + esc(siteAlt(s, ' website, full page')) + '"></div><div class="hint">Scroll the page ↓</div></div>' +
+        (s.mobile ? '<div class="phone"><img src="' + esc(s.mobile) + '" alt="' + esc(siteAlt(s, ' website on a phone')) + '"></div>' : '');
       micro.classList.add('open'); lockScroll(true);
       sheet.scrollTop = 0;
       var scroller = micro.querySelector('.browser .scroller');
@@ -286,7 +298,7 @@
           '<source src="' + esc(it.src) + '" type="video/mp4">' +
           '<source src="' + esc(it.src.replace(/\.mp4$/, '.webm')) + '" type="video/webm">' +
         '</video>'
-      : '<img src="' + esc(it.src) + '" alt="' + esc(it.title || '') + '">';
+      : '<img src="' + esc(it.src) + '" alt="' + esc(it.alt || it.title || '') + '">';
     lb.querySelector('.inner').innerHTML = media + '<div class="cap">' + (it.title ? '<span>' + esc(it.title) + '</span>' : '') + (it.sub ? '<small>' + esc(it.sub) + '</small>' : '') + (it.url ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.linkLabel || 'Open ↗') + '</a>' : '') + '</div>';
     lb.querySelector('.prev').style.display = lb.querySelector('.next').style.display = lbList.length > 1 ? '' : 'none';
   }
@@ -319,7 +331,7 @@
   // The marquee animates continuously, so it is fed the lightest clips (art.json is sorted by size).
   function marqueeFill(track, gifs, count) {
     var picks = gifs.slice(0, count);
-    track.innerHTML = picks.map(function (g) { return '<div class="item">' + giphyAnim(g.id, g.title) + '</div>'; }).join('');
+    track.innerHTML = picks.map(function (g) { return '<div class="item">' + giphyAnim(g.id, g.alt || g.title) + '</div>'; }).join('');
     startMarquee(track, 70);
   }
 
@@ -364,6 +376,7 @@
 
   // ── Public API ──
   window.GA = {
+    live: live,
     loadVideos: loadVideos, vcard: vcard, openVideo: openVideo, setPlaylist: setPlaylist, fmtDur: fmtDur, esc: esc, CAT_LABEL: CAT_LABEL,
     loadSites: loadSites, scard: scard, openSite: openSite,
     loadArt: loadArt, openLb: openLb, loopHTML: loopHTML, giphyMp4: giphyMp4, giphyStill: giphyStill, giphyWebp: giphyWebp, giphyImg: giphyImg, giphyAnim: giphyAnim, bindGifHover: bindGifHover, marqueeFill: marqueeFill, startMarquee: startMarquee,

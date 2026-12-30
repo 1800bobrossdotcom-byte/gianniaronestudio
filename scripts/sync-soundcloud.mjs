@@ -3,7 +3,7 @@
 // The playlists list stays hand-curated; only its track counts are refreshed.
 //
 //   npm run sync-soundcloud
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -46,7 +46,8 @@ async function art(url) {
   if (!url) return null;
   const m = url.match(/artworks-(.+)-large\.(\w+)/);
   if (!m) return null;
-  const local = [`${m[1]}.${m[2]}`, `${m[1]}.jpg`].find(f => existsSync(path.join(ART_DIR, f)));
+  // scripts/seo/build.mjs renames covers but keeps the artwork id in the name
+  const local = readdirSync(ART_DIR).find(f => f.includes(m[1]));
   if (local) return `/img/music/${local}`;
   writeFileSync(path.join(ART_DIR, `${m[1]}.jpg`), await get(url.replace('-large.', '-t500x500.'), 'buf'));
   console.log('  art', `${m[1]}.jpg`);
