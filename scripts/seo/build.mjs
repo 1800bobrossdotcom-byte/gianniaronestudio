@@ -159,7 +159,7 @@ try {
 
 // ── 4. pages ──
 const page = f => path.join(PUB, f, 'index.html');
-const SAME_AS = ['https://def.social/@lovebeing', 'https://vimeo.com/uaawtf', 'https://soundcloud.com/v-i-s-i-t-o-r', 'https://www.instagram.com/gianniarone/', 'https://giphy.com/gianniarone', 'https://www.behance.net/gianniarone', 'https://superrare.com/lovebeing', 'https://pepe.wtf/artists/LOVEBEING'];
+const SAME_AS = ['https://www.linkedin.com/in/gianni-arone-655238422/', 'https://def.social/@lovebeing', 'https://vimeo.com/uaawtf', 'https://soundcloud.com/v-i-s-i-t-o-r', 'https://www.instagram.com/gianniarone/', 'https://giphy.com/gianniarone', 'https://www.behance.net/gianniarone', 'https://superrare.com/lovebeing', 'https://pepe.wtf/artists/LOVEBEING'];
 const person = {
   '@type': 'Person', ...PERSON, name: NAME, givenName: 'Gianni', familyName: 'Arone', alternateName: ['LOVEBEING', 'visitor', 'V1S1T0R'], url: SITE + '/',
   image: { '@type': 'ImageObject', '@id': `${SITE}/#portrait`, contentUrl: SITE + PORTRAIT, url: SITE + PORTRAIT, width: 1500, height: 2000, caption: PORTRAIT_ALT },
