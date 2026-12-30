@@ -29,6 +29,8 @@ const save = (f, d) => write(path.join(PUB, f), JSON.stringify(d, null, 1) + '\n
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const abs = p => (/^https?:/.test(p) ? p : SITE + p);
 const bare = p => p.split('?')[0];
+// The photo of Gianni that search engines should show for the name.
+const PORTRAIT = '/img/gianni-arone-portrait.jpg', PORTRAIT_ALT = 'Portrait of Gianni Arone in headphones and a black face mask, glasses pushed up, black and white';
 const isoDur = s => `PT${Math.floor(Math.round(s) / 60)}M${Math.round(s) % 60}S`;
 const fmtDur = s => { s = Math.round(s || 0); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 function slug(t, max = 60) {
@@ -124,6 +126,7 @@ for (const s of sites.sites) each(s, ['shot', 'full', 'mobile'], { title: `${s.n
 for (const t of [...music.tracks, ...music.playlists]) if (t.art) covers.set(bare(t.art), t.title);
 for (const t of [...music.tracks, ...music.playlists]) if (t.art) add(t.art, { title: covers.get(bare(t.art)), desc: `Cover art for “${covers.get(bare(t.art))}”, music by ${NAME} (visitor)`, keys: ['music', 'visitor'] });
 for (const d of ['beyond-measure', 'semina', 'tourn']) add(`/video/${d}/poster.jpg`, { title: d, desc: `${d.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())}, music video by ${NAME}`, own: true, year: 2026, keys: ['music video'] });
+for (const p of [PORTRAIT, PORTRAIT.replace('.jpg', '-750.jpg')]) add(p, { title: `${NAME}, portrait`, desc: PORTRAIT_ALT, person: true, keys: ['portrait'] });
 const byFile = new Map(meta.map(m => [m.file, m]));
 try {
   const files = [...byFile.keys()];
@@ -135,7 +138,7 @@ try {
     const jpg = m.file.endsWith('.jpg'), rights = `© ${m.year ? m.year + ' ' : ''}${NAME}`;
     const set = (k, v) => args.push(`-${k}=${String(v).replace(/\s*\n\s*/g, ' ')}`);
     set('XMP-dc:Title', m.title); set('XMP-dc:Description', m.desc); set('XMP-photoshop:Credit', NAME);
-    set(m.own ? 'XMP-dc:Creator' : 'XMP-dc:Contributor', NAME);
+    set(m.person ? 'XMP-iptcExt:PersonInImage' : m.own ? 'XMP-dc:Creator' : 'XMP-dc:Contributor', NAME);
     set('XMP-iptcCore:CreatorWorkURL', SITE + '/');
     for (const k of new Set([NAME, ...m.keys])) set('XMP-dc:Subject', k);
     if (m.own) { set('XMP-dc:Rights', rights); set('EXIF:Artist', NAME); set('EXIF:Copyright', rights); }
@@ -159,6 +162,7 @@ const page = f => path.join(PUB, f, 'index.html');
 const SAME_AS = ['https://def.social/@lovebeing', 'https://vimeo.com/uaawtf', 'https://soundcloud.com/v-i-s-i-t-o-r', 'https://www.instagram.com/gianniarone/', 'https://giphy.com/gianniarone', 'https://www.behance.net/gianniarone', 'https://superrare.com/lovebeing', 'https://pepe.wtf/artists/LOVEBEING'];
 const person = {
   '@type': 'Person', ...PERSON, name: NAME, givenName: 'Gianni', familyName: 'Arone', alternateName: ['LOVEBEING', 'visitor', 'V1S1T0R'], url: SITE + '/',
+  image: { '@type': 'ImageObject', '@id': `${SITE}/#portrait`, contentUrl: SITE + PORTRAIT, url: SITE + PORTRAIT, width: 1500, height: 2000, caption: PORTRAIT_ALT },
   jobTitle: ['Motion Designer', 'Video Editor', 'Artist', 'Director of Digital Operations'], worksFor: { '@type': 'Organization', name: 'Evolution24 Properties' },
   address: { '@type': 'PostalAddress', addressLocality: 'Rochester', addressRegion: 'NY', addressCountry: 'US' },
   knowsAbout: ['Motion design', 'Video editing', 'Illustration', 'GIF art', 'Web design', 'Music production'], sameAs: SAME_AS,
@@ -213,7 +217,7 @@ for (const p of PAGES) {
   h = h.replace(/<title>.*?<\/title>/, `<title>${esc(p.title)}</title>`);
   const desc = /<meta name="description" content="([^"]*)"/.exec(h)[1]; // already escaped
   const img = abs(bare(p.img)), graph = [person, website];
-  const pg = { '@type': p.type, '@id': url + '#page', url, name: p.title, isPartOf: { '@id': website['@id'] }, about: PERSON, author: PERSON, primaryImageOfPage: { '@type': 'ImageObject', contentUrl: img }, ...p.ld };
+  const pg = { '@type': p.type, '@id': url + '#page', url, name: p.title, isPartOf: { '@id': website['@id'] }, about: PERSON, author: PERSON, primaryImageOfPage: { '@type': 'ImageObject', contentUrl: p.ld ? SITE + PORTRAIT : img }, ...p.ld };
   if (p.items) pg.mainEntity = { '@type': 'ItemList', numberOfItems: p.items.length, itemListElement: p.items.map((item, i) => ({ '@type': 'ListItem', position: i + 1, item })) };
   let vtags = '';
   if (p.video) {
@@ -286,7 +290,8 @@ const imgs = l => [...new Set(l.filter(Boolean).map(u => abs(bare(u))))].map(u =
 const vid = (v) => `    <video:video><video:thumbnail_loc>${x(v.thumb)}</video:thumbnail_loc><video:title>${x(v.title)}</video:title><video:description>${x(v.desc.slice(0, 2000))}</video:description>${v.file ? `<video:content_loc>${v.file}</video:content_loc>` : `<video:player_loc>${v.player}</video:player_loc>`}${v.dur ? `<video:duration>${Math.round(v.dur)}</video:duration>` : ''}<video:publication_date>${v.date}</video:publication_date></video:video>`;
 const big = o => (o.type === 'loop' ? o.poster : o.src || o.thumb);
 const EXTRA = {
-  '': [reel.thumb, ...[B('31'), B('14'), B('16'), B('19'), B('02')].map(big)],
+  '': [PORTRAIT, reel.thumb, ...[B('31'), B('14'), B('16'), B('19'), B('02')].map(big)],
+  contact: [PORTRAIT],
   video: [...vids.videos.map(v => v.thumb)],
   art: [...art.behance, ...art.superrare, ...art.fakerares, ...art.physical].map(big),
   'art/gallery': art.physical.map(big),
