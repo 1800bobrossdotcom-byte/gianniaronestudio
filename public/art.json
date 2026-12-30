@@ -3,354 +3,396 @@
   {
    "id": "00",
    "type": "image",
-   "src": "/img/art/behance/00.webp",
+   "src": "/img/art/behance/gianni-arone-painted-portrait-of-a-long-haired-figure-crossed-by-arrows-00.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-00.webp"
+   "thumb": "/img/art/thumb/gianni-arone-painted-portrait-of-a-long-haired-figure-crossed-by-arrows-00-thumb.webp",
+   "alt": "Painted portrait of a long-haired figure crossed by arrows and gold rings, digital illustration by Gianni Arone"
   },
   {
    "id": "01",
    "type": "image",
-   "src": "/img/art/behance/01.webp",
+   "src": "/img/art/behance/gianni-arone-painted-portrait-of-a-man-with-blue-brushstrokes-an-ibm-logo-01.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-01.webp"
+   "thumb": "/img/art/thumb/gianni-arone-painted-portrait-of-a-man-with-blue-brushstrokes-an-ibm-logo-01-thumb.webp",
+   "alt": "Painted portrait of a man with blue brushstrokes, an IBM logo and a red eye flare, digital illustration by Gianni Arone"
   },
   {
    "id": "02",
    "type": "loop",
-   "src": "/img/art/behance/02.mp4",
-   "poster": "/img/art/behance/02.jpg",
+   "src": "/img/art/behance/gianni-arone-red-and-white-wireframe-creature-with-stalk-eyes-and-the-02.mp4",
+   "poster": "/img/art/behance/gianni-arone-red-and-white-wireframe-creature-with-stalk-eyes-and-the-02.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/02-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-red-and-white-wireframe-creature-with-stalk-eyes-and-the-02-thumb.webp",
+   "alt": "Red and white wireframe creature with stalk eyes and the word FRIEND, animated GIF art by Gianni Arone"
   },
   {
    "id": "03",
    "type": "loop",
-   "src": "/img/art/behance/03.mp4",
-   "poster": "/img/art/behance/03.jpg",
+   "src": "/img/art/behance/gianni-arone-black-and-white-collage-of-patterns-a-smiling-sun-face-and-03.mp4",
+   "poster": "/img/art/behance/gianni-arone-black-and-white-collage-of-patterns-a-smiling-sun-face-and-03.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/03-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-black-and-white-collage-of-patterns-a-smiling-sun-face-and-03-thumb.webp",
+   "alt": "Black and white collage of patterns, a smiling sun face and the word TRASH, animated GIF art by Gianni Arone"
   },
   {
    "id": "04",
    "type": "loop",
-   "src": "/img/art/behance/04.mp4",
-   "poster": "/img/art/behance/04.jpg",
+   "src": "/img/art/behance/gianni-arone-black-ink-portrait-of-a-hooded-face-with-scratched-04.mp4",
+   "poster": "/img/art/behance/gianni-arone-black-ink-portrait-of-a-hooded-face-with-scratched-04.jpg",
    "w": 1400,
    "h": 1824,
-   "thumbPoster": "/img/art/thumb/04-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-black-ink-portrait-of-a-hooded-face-with-scratched-04-thumb.webp",
+   "alt": "Black ink portrait of a hooded face with scratched handwriting, animated GIF art by Gianni Arone"
   },
   {
    "id": "05",
    "type": "image",
-   "src": "/img/art/behance/05.webp",
+   "src": "/img/art/behance/gianni-arone-mixed-media-collage-with-a-shouting-face-torn-paper-and-blue-05.webp",
    "w": 1400,
    "h": 1073,
-   "thumb": "/img/art/thumb/beh-05.webp"
+   "thumb": "/img/art/thumb/gianni-arone-mixed-media-collage-with-a-shouting-face-torn-paper-and-blue-05-thumb.webp",
+   "alt": "Mixed-media collage with a shouting face, torn paper and blue patterns, digital illustration by Gianni Arone"
   },
   {
    "id": "06",
    "type": "image",
-   "src": "/img/art/behance/06.webp",
+   "src": "/img/art/behance/gianni-arone-white-line-drawing-of-a-kneeling-figure-pouring-water-on-06.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-06.webp"
+   "thumb": "/img/art/thumb/gianni-arone-white-line-drawing-of-a-kneeling-figure-pouring-water-on-06-thumb.webp",
+   "alt": "White line drawing of a kneeling figure pouring water, on black, digital illustration by Gianni Arone"
   },
   {
    "id": "07",
    "type": "image",
-   "src": "/img/art/behance/07.webp",
+   "src": "/img/art/behance/gianni-arone-white-line-drawing-of-a-horned-minotaur-on-black-07.webp",
    "w": 1400,
    "h": 2100,
-   "thumb": "/img/art/thumb/beh-07.webp"
+   "thumb": "/img/art/thumb/gianni-arone-white-line-drawing-of-a-horned-minotaur-on-black-07-thumb.webp",
+   "alt": "White line drawing of a horned minotaur, on black, digital illustration by Gianni Arone"
   },
   {
    "id": "08",
    "type": "image",
-   "src": "/img/art/behance/08.webp",
+   "src": "/img/art/behance/gianni-arone-cubist-portrait-of-a-figure-in-a-black-hat-and-bow-tie-08.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-08.webp"
+   "thumb": "/img/art/thumb/gianni-arone-cubist-portrait-of-a-figure-in-a-black-hat-and-bow-tie-08-thumb.webp",
+   "alt": "Cubist portrait of a figure in a black hat and bow tie, digital illustration by Gianni Arone"
   },
   {
    "id": "09",
    "type": "image",
-   "src": "/img/art/behance/09.webp",
+   "src": "/img/art/behance/gianni-arone-painted-portrait-of-a-horned-face-built-from-overlapping-09.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-09.webp"
+   "thumb": "/img/art/thumb/gianni-arone-painted-portrait-of-a-horned-face-built-from-overlapping-09-thumb.webp",
+   "alt": "Painted portrait of a horned face built from overlapping shapes, digital illustration by Gianni Arone"
   },
   {
    "id": "10",
    "type": "loop",
-   "src": "/img/art/behance/10.mp4",
-   "poster": "/img/art/behance/10.jpg",
+   "src": "/img/art/behance/gianni-arone-pixel-melted-portrait-bust-in-brown-and-pale-blue-10.mp4",
+   "poster": "/img/art/behance/gianni-arone-pixel-melted-portrait-bust-in-brown-and-pale-blue-10.jpg",
    "w": 700,
    "h": 751,
-   "thumbPoster": "/img/art/thumb/10-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-pixel-melted-portrait-bust-in-brown-and-pale-blue-10-thumb.webp",
+   "alt": "Pixel-melted portrait bust in brown and pale blue, animated GIF art by Gianni Arone"
   },
   {
    "id": "11",
    "type": "loop",
-   "src": "/img/art/behance/11.mp4",
-   "poster": "/img/art/behance/11.jpg",
+   "src": "/img/art/behance/gianni-arone-glitch-portrait-of-a-dark-haired-woman-with-a-blue-nose-and-11.mp4",
+   "poster": "/img/art/behance/gianni-arone-glitch-portrait-of-a-dark-haired-woman-with-a-blue-nose-and-11.jpg",
    "w": 800,
    "h": 800,
-   "thumbPoster": "/img/art/thumb/11-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-glitch-portrait-of-a-dark-haired-woman-with-a-blue-nose-and-11-thumb.webp",
+   "alt": "Glitch portrait of a dark-haired woman with a blue nose and green skin, animated GIF art by Gianni Arone"
   },
   {
    "id": "12",
    "type": "image",
-   "src": "/img/art/behance/12.webp",
+   "src": "/img/art/behance/gianni-arone-smiling-line-figure-with-raised-hands-and-black-trousers-on-12.webp",
    "w": 1400,
    "h": 1826,
-   "thumb": "/img/art/thumb/beh-12.webp"
+   "thumb": "/img/art/thumb/gianni-arone-smiling-line-figure-with-raised-hands-and-black-trousers-on-12-thumb.webp",
+   "alt": "Smiling line figure with raised hands and black trousers, on yellow, digital illustration by Gianni Arone"
   },
   {
    "id": "13",
    "type": "loop",
-   "src": "/img/art/behance/13.mp4",
-   "poster": "/img/art/behance/13.jpg",
+   "src": "/img/art/behance/gianni-arone-altered-vintage-photo-of-a-seated-woman-in-a-swimsuit-her-13.mp4",
+   "poster": "/img/art/behance/gianni-arone-altered-vintage-photo-of-a-seated-woman-in-a-swimsuit-her-13.jpg",
    "w": 1400,
    "h": 1927,
-   "thumbPoster": "/img/art/thumb/13-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-altered-vintage-photo-of-a-seated-woman-in-a-swimsuit-her-13-thumb.webp",
+   "alt": "Altered vintage photo of a seated woman in a swimsuit, her face covered by a drawn spaceman, animated GIF art by Gianni Arone"
   },
   {
    "id": "14",
    "type": "image",
-   "src": "/img/art/behance/14.webp",
+   "src": "/img/art/behance/gianni-arone-dense-neon-collage-of-faces-numbers-and-a-dark-ghost-figure-14.webp",
    "w": 1400,
    "h": 1073,
-   "thumb": "/img/art/thumb/beh-14.webp"
+   "thumb": "/img/art/thumb/gianni-arone-dense-neon-collage-of-faces-numbers-and-a-dark-ghost-figure-14-thumb.webp",
+   "alt": "Dense neon collage of faces, numbers and a dark ghost figure, digital illustration by Gianni Arone"
   },
   {
    "id": "15",
    "type": "image",
-   "src": "/img/art/behance/15.webp",
+   "src": "/img/art/behance/gianni-arone-cubist-dancer-kicking-a-red-shoe-on-red-15.webp",
    "w": 1400,
    "h": 1750,
-   "thumb": "/img/art/thumb/beh-15.webp"
+   "thumb": "/img/art/thumb/gianni-arone-cubist-dancer-kicking-a-red-shoe-on-red-15-thumb.webp",
+   "alt": "Cubist dancer kicking a red shoe, on red, digital illustration by Gianni Arone"
   },
   {
    "id": "16",
    "type": "image",
-   "src": "/img/art/behance/16.webp",
+   "src": "/img/art/behance/gianni-arone-crouching-cubist-figure-beside-a-green-bearded-creature-on-16.webp",
    "w": 1400,
    "h": 1750,
-   "thumb": "/img/art/thumb/beh-16.webp"
+   "thumb": "/img/art/thumb/gianni-arone-crouching-cubist-figure-beside-a-green-bearded-creature-on-16-thumb.webp",
+   "alt": "Crouching cubist figure beside a green bearded creature, on orange, digital illustration by Gianni Arone"
   },
   {
    "id": "17",
    "type": "image",
-   "src": "/img/art/behance/17.webp",
+   "src": "/img/art/behance/gianni-arone-two-costumed-figures-greeting-each-other-as-a-black-cat-17.webp",
    "w": 1400,
    "h": 1750,
-   "thumb": "/img/art/thumb/beh-17.webp"
+   "thumb": "/img/art/thumb/gianni-arone-two-costumed-figures-greeting-each-other-as-a-black-cat-17-thumb.webp",
+   "alt": "Two costumed figures greeting each other as a black cat watches, digital illustration by Gianni Arone"
   },
   {
    "id": "18",
    "type": "image",
-   "src": "/img/art/behance/18.webp",
+   "src": "/img/art/behance/gianni-arone-red-bird-of-prey-in-profile-made-of-patterned-shapes-on-18.webp",
    "w": 1400,
    "h": 1750,
-   "thumb": "/img/art/thumb/beh-18.webp"
+   "thumb": "/img/art/thumb/gianni-arone-red-bird-of-prey-in-profile-made-of-patterned-shapes-on-18-thumb.webp",
+   "alt": "Red bird of prey in profile made of patterned shapes, on black, digital illustration by Gianni Arone"
   },
   {
    "id": "19",
    "type": "image",
-   "src": "/img/art/behance/19.webp",
+   "src": "/img/art/behance/gianni-arone-pink-haired-child-holding-a-flower-beside-a-giant-pale-bear-19.webp",
    "w": 1400,
    "h": 1750,
-   "thumb": "/img/art/thumb/beh-19.webp"
+   "thumb": "/img/art/thumb/gianni-arone-pink-haired-child-holding-a-flower-beside-a-giant-pale-bear-19-thumb.webp",
+   "alt": "Pink-haired child holding a flower beside a giant pale bear and cactuses, digital illustration by Gianni Arone"
   },
   {
    "id": "20",
    "type": "image",
-   "src": "/img/art/behance/20.webp",
+   "src": "/img/art/behance/gianni-arone-bright-drawing-of-a-crowd-in-a-park-with-trees-a-stream-and-20.webp",
    "w": 1400,
    "h": 1750,
-   "thumb": "/img/art/thumb/beh-20.webp"
+   "thumb": "/img/art/thumb/gianni-arone-bright-drawing-of-a-crowd-in-a-park-with-trees-a-stream-and-20-thumb.webp",
+   "alt": "Bright drawing of a crowd in a park with trees, a stream and a dog, digital illustration by Gianni Arone"
   },
   {
    "id": "21",
    "type": "loop",
-   "src": "/img/art/behance/21.mp4",
-   "poster": "/img/art/behance/21.jpg",
+   "src": "/img/art/behance/gianni-arone-embossed-blue-portrait-of-a-young-person-beside-the-word-21.mp4",
+   "poster": "/img/art/behance/gianni-arone-embossed-blue-portrait-of-a-young-person-beside-the-word-21.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/21-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-embossed-blue-portrait-of-a-young-person-beside-the-word-21-thumb.webp",
+   "alt": "Embossed blue portrait of a young person beside the word ZENCHILD, animated GIF art by Gianni Arone"
   },
   {
    "id": "22",
    "type": "loop",
-   "src": "/img/art/behance/22.mp4",
-   "poster": "/img/art/behance/22.jpg",
+   "src": "/img/art/behance/gianni-arone-embossed-faceless-bust-with-the-word-silence-over-a-pink-and-22.mp4",
+   "poster": "/img/art/behance/gianni-arone-embossed-faceless-bust-with-the-word-silence-over-a-pink-and-22.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/22-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-embossed-faceless-bust-with-the-word-silence-over-a-pink-and-22-thumb.webp",
+   "alt": "Embossed faceless bust with the word SILENCE over a pink and orange sunset, animated GIF art by Gianni Arone"
   },
   {
    "id": "23",
    "type": "loop",
-   "src": "/img/art/behance/23.mp4",
-   "poster": "/img/art/behance/23.jpg",
+   "src": "/img/art/behance/gianni-arone-embossed-profile-of-a-man-with-a-torn-ear-on-turquoise-23.mp4",
+   "poster": "/img/art/behance/gianni-arone-embossed-profile-of-a-man-with-a-torn-ear-on-turquoise-23.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/23-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-embossed-profile-of-a-man-with-a-torn-ear-on-turquoise-23-thumb.webp",
+   "alt": "Embossed profile of a man with a torn ear, on turquoise, animated GIF art by Gianni Arone"
   },
   {
    "id": "24",
    "type": "loop",
-   "src": "/img/art/behance/24.mp4",
-   "poster": "/img/art/behance/24.jpg",
+   "src": "/img/art/behance/gianni-arone-embossed-abstract-bust-split-between-red-and-blue-24.mp4",
+   "poster": "/img/art/behance/gianni-arone-embossed-abstract-bust-split-between-red-and-blue-24.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/24-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-embossed-abstract-bust-split-between-red-and-blue-24-thumb.webp",
+   "alt": "Embossed abstract bust split between red and blue, animated GIF art by Gianni Arone"
   },
   {
    "id": "25",
    "type": "image",
-   "src": "/img/art/behance/25.webp",
+   "src": "/img/art/behance/gianni-arone-screen-print-style-collage-with-a-skull-a-red-sun-and-a-25.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-25.webp"
+   "thumb": "/img/art/thumb/gianni-arone-screen-print-style-collage-with-a-skull-a-red-sun-and-a-25-thumb.webp",
+   "alt": "Screen-print style collage with a skull, a red sun and a picket fence, digital illustration by Gianni Arone"
   },
   {
    "id": "26",
    "type": "image",
-   "src": "/img/art/behance/26.webp",
+   "src": "/img/art/behance/gianni-arone-vhs-scanline-glitch-reading-no-self-know-self-26.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-26.webp"
+   "thumb": "/img/art/thumb/gianni-arone-vhs-scanline-glitch-reading-no-self-know-self-26-thumb.webp",
+   "alt": "VHS scanline glitch reading NO SELF KNOW SELF, digital illustration by Gianni Arone"
   },
   {
    "id": "27",
    "type": "image",
-   "src": "/img/art/behance/27.webp",
+   "src": "/img/art/behance/gianni-arone-ink-figure-with-long-black-arms-and-blue-shoes-holding-a-27.webp",
    "w": 1400,
    "h": 1680,
-   "thumb": "/img/art/thumb/beh-27.webp"
+   "thumb": "/img/art/thumb/gianni-arone-ink-figure-with-long-black-arms-and-blue-shoes-holding-a-27-thumb.webp",
+   "alt": "Ink figure with long black arms and blue shoes holding a purple plant, digital illustration by Gianni Arone"
   },
   {
    "id": "28",
    "type": "image",
-   "src": "/img/art/behance/28.webp",
+   "src": "/img/art/behance/gianni-arone-childlike-drawing-of-a-figure-in-a-white-coat-and-big-boots-28.webp",
    "w": 1400,
    "h": 1824,
-   "thumb": "/img/art/thumb/beh-28.webp"
+   "thumb": "/img/art/thumb/gianni-arone-childlike-drawing-of-a-figure-in-a-white-coat-and-big-boots-28-thumb.webp",
+   "alt": "Childlike drawing of a figure in a white coat and big boots holding a bouquet, digital illustration by Gianni Arone"
   },
   {
    "id": "29",
    "type": "image",
-   "src": "/img/art/behance/29.webp",
+   "src": "/img/art/behance/gianni-arone-row-of-six-horned-skull-figures-wrapped-in-white-line-29.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-29.webp"
+   "thumb": "/img/art/thumb/gianni-arone-row-of-six-horned-skull-figures-wrapped-in-white-line-29-thumb.webp",
+   "alt": "Row of six horned skull figures wrapped in white line, digital illustration by Gianni Arone"
   },
   {
    "id": "30",
    "type": "image",
-   "src": "/img/art/behance/30.webp",
+   "src": "/img/art/behance/gianni-arone-repeating-white-line-profile-emitting-rays-from-its-eyes-on-30.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-30.webp"
+   "thumb": "/img/art/thumb/gianni-arone-repeating-white-line-profile-emitting-rays-from-its-eyes-on-30-thumb.webp",
+   "alt": "Repeating white line profile emitting rays from its eyes, on black, digital illustration by Gianni Arone"
   },
   {
    "id": "31",
    "type": "image",
-   "src": "/img/art/behance/31.webp",
+   "src": "/img/art/behance/gianni-arone-red-bull-like-creature-covered-in-flowers-on-purple-31.webp",
    "w": 1400,
    "h": 1375,
-   "thumb": "/img/art/thumb/beh-31.webp"
+   "thumb": "/img/art/thumb/gianni-arone-red-bull-like-creature-covered-in-flowers-on-purple-31-thumb.webp",
+   "alt": "Red bull-like creature covered in flowers, on purple, digital illustration by Gianni Arone"
   },
   {
    "id": "32",
    "type": "image",
-   "src": "/img/art/behance/32.webp",
+   "src": "/img/art/behance/gianni-arone-collage-of-a-woman-in-a-white-coat-with-diagrams-and-a-brain-32.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-32.webp"
+   "thumb": "/img/art/thumb/gianni-arone-collage-of-a-woman-in-a-white-coat-with-diagrams-and-a-brain-32-thumb.webp",
+   "alt": "Collage of a woman in a white coat with diagrams and a brain-patterned head, digital illustration by Gianni Arone"
   },
   {
    "id": "33",
    "type": "loop",
-   "src": "/img/art/behance/33.mp4",
-   "poster": "/img/art/behance/33.jpg",
+   "src": "/img/art/behance/gianni-arone-op-art-face-with-a-third-eye-formed-from-black-and-white-33.mp4",
+   "poster": "/img/art/behance/gianni-arone-op-art-face-with-a-third-eye-formed-from-black-and-white-33.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/33-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-op-art-face-with-a-third-eye-formed-from-black-and-white-33-thumb.webp",
+   "alt": "Op-art face with a third eye formed from black and white contour lines, animated GIF art by Gianni Arone"
   },
   {
    "id": "34",
    "type": "loop",
-   "src": "/img/art/behance/34.mp4",
-   "poster": "/img/art/behance/34.jpg",
+   "src": "/img/art/behance/gianni-arone-pixel-sorted-skull-in-a-hat-over-concentric-dots-34.mp4",
+   "poster": "/img/art/behance/gianni-arone-pixel-sorted-skull-in-a-hat-over-concentric-dots-34.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/34-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-pixel-sorted-skull-in-a-hat-over-concentric-dots-34-thumb.webp",
+   "alt": "Pixel-sorted skull in a hat over concentric dots, animated GIF art by Gianni Arone"
   },
   {
    "id": "35",
    "type": "loop",
-   "src": "/img/art/behance/35.mp4",
-   "poster": "/img/art/behance/35.jpg",
+   "src": "/img/art/behance/gianni-arone-red-and-teal-skull-made-of-contour-lines-35.mp4",
+   "poster": "/img/art/behance/gianni-arone-red-and-teal-skull-made-of-contour-lines-35.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/35-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-red-and-teal-skull-made-of-contour-lines-35-thumb.webp",
+   "alt": "Red and teal skull made of contour lines, animated GIF art by Gianni Arone"
   },
   {
    "id": "36",
    "type": "loop",
-   "src": "/img/art/behance/36.mp4",
-   "poster": "/img/art/behance/36.jpg",
+   "src": "/img/art/behance/gianni-arone-dark-silhouette-with-glowing-green-eyes-and-data-mosh-36.mp4",
+   "poster": "/img/art/behance/gianni-arone-dark-silhouette-with-glowing-green-eyes-and-data-mosh-36.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/36-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-dark-silhouette-with-glowing-green-eyes-and-data-mosh-36-thumb.webp",
+   "alt": "Dark silhouette with glowing green eyes and data-mosh patterns, animated GIF art by Gianni Arone"
   },
   {
    "id": "37",
    "type": "loop",
-   "src": "/img/art/behance/37.mp4",
-   "poster": "/img/art/behance/37.jpg",
+   "src": "/img/art/behance/gianni-arone-glitch-figure-with-a-red-oval-mask-and-a-drawn-smile-37.mp4",
+   "poster": "/img/art/behance/gianni-arone-glitch-figure-with-a-red-oval-mask-and-a-drawn-smile-37.jpg",
    "w": 1400,
    "h": 1400,
-   "thumbPoster": "/img/art/thumb/37-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-glitch-figure-with-a-red-oval-mask-and-a-drawn-smile-37-thumb.webp",
+   "alt": "Glitch figure with a red oval mask and a drawn smile, animated GIF art by Gianni Arone"
   },
   {
    "id": "38",
    "type": "image",
-   "src": "/img/art/behance/38.webp",
+   "src": "/img/art/behance/gianni-arone-line-figure-with-a-striped-bird-mask-and-a-blue-hand-on-38.webp",
    "w": 1400,
    "h": 1826,
-   "thumb": "/img/art/thumb/beh-38.webp"
+   "thumb": "/img/art/thumb/gianni-arone-line-figure-with-a-striped-bird-mask-and-a-blue-hand-on-38-thumb.webp",
+   "alt": "Line figure with a striped bird mask and a blue hand, on black, digital illustration by Gianni Arone"
   },
   {
    "id": "39",
    "type": "loop",
-   "src": "/img/art/behance/39.mp4",
-   "poster": "/img/art/behance/39.jpg",
+   "src": "/img/art/behance/gianni-arone-red-skeleton-with-mouse-ears-and-stars-on-black-39.mp4",
+   "poster": "/img/art/behance/gianni-arone-red-skeleton-with-mouse-ears-and-stars-on-black-39.jpg",
    "w": 1400,
    "h": 1826,
-   "thumbPoster": "/img/art/thumb/39-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-red-skeleton-with-mouse-ears-and-stars-on-black-39-thumb.webp",
+   "alt": "Red skeleton with mouse ears and stars, on black, animated GIF art by Gianni Arone"
   },
   {
    "id": "40",
    "type": "image",
-   "src": "/img/art/behance/40.webp",
+   "src": "/img/art/behance/gianni-arone-yellow-skull-inside-a-dark-hood-on-red-40.webp",
    "w": 1400,
    "h": 1400,
-   "thumb": "/img/art/thumb/beh-40.webp"
+   "thumb": "/img/art/thumb/gianni-arone-yellow-skull-inside-a-dark-hood-on-red-40-thumb.webp",
+   "alt": "Yellow skull inside a dark hood, on red, digital illustration by Gianni Arone"
   },
   {
    "id": "41",
    "type": "image",
-   "src": "/img/art/behance/41.webp",
+   "src": "/img/art/behance/gianni-arone-seated-figure-with-a-blue-face-in-a-large-red-hat-on-red-41.webp",
    "w": 1400,
    "h": 1867,
-   "thumb": "/img/art/thumb/beh-41.webp"
+   "thumb": "/img/art/thumb/gianni-arone-seated-figure-with-a-blue-face-in-a-large-red-hat-on-red-41-thumb.webp",
+   "alt": "Seated figure with a blue face in a large red hat, on red, digital illustration by Gianni Arone"
   }
  ],
  "superrare": [
@@ -358,709 +400,827 @@
    "title": "a drive should be an adventure home, no matter the destination",
    "series": "Scanman",
    "year": 2026,
-   "src": "/img/art/sr/cfb65bd6db43b795.jpg",
+   "src": "/img/art/sr/gianni-arone-a-drive-should-be-an-adventure-home-no-matter-the-cfb65b.jpg",
    "w": 5100,
    "h": 7020,
    "url": "https://superrare.com/artwork/eth/0x3576Bb77Afe26dDb293DF7a920c1AA993CcE6f1a/9",
    "description": "scan of two old photos, old thread, dust and hair",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-cfb65bd6db43b795.webp"
+   "thumb": "/img/art/thumb/gianni-arone-a-drive-should-be-an-adventure-home-no-matter-the-cfb65b-thumb.webp",
+   "id": "cfb65bd6db43b795",
+   "alt": "“a drive should be an adventure home, no matter the destination” (2026): two old photos joined by tangled black thread, scanner art by Gianni Arone"
   },
   {
    "title": "the simplicity of a present Ghost",
    "series": "Scanman",
    "year": 2026,
-   "src": "/img/art/sr/b5e7154598765f77.jpg",
+   "src": "/img/art/sr/gianni-arone-the-simplicity-of-a-present-ghost-b5e715.jpg",
    "w": 5100,
    "h": 7020,
    "url": "https://superrare.com/artwork/eth/0x3576Bb77Afe26dDb293DF7a920c1AA993CcE6f1a/8",
    "description": "scan of antique photo",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-b5e7154598765f77.webp"
+   "thumb": "/img/art/thumb/gianni-arone-the-simplicity-of-a-present-ghost-b5e715-thumb.webp",
+   "id": "b5e7154598765f77",
+   "alt": "“the simplicity of a present Ghost” (2026): one small antique photo centered on white, scanner art by Gianni Arone"
   },
   {
    "title": "no honour amongst thieves who reject the blessings of bread over coins",
    "series": "Scanman",
    "year": 2026,
-   "src": "/img/art/sr/f7edbfc62a11cb61.jpg",
+   "src": "/img/art/sr/gianni-arone-no-honour-amongst-thieves-who-reject-the-blessings-of-bread-f7edbf.jpg",
    "w": 5100,
    "h": 7020,
    "url": "https://superrare.com/artwork/eth/0x3576Bb77Afe26dDb293DF7a920c1AA993CcE6f1a/6",
    "description": "scan of ninja face mask label, handmade sign, metal clip",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-f7edbfc62a11cb61.webp"
+   "thumb": "/img/art/thumb/gianni-arone-no-honour-amongst-thieves-who-reject-the-blessings-of-bread-f7edbf-thumb.webp",
+   "id": "f7edbfc62a11cb61",
+   "alt": "“no honour amongst thieves who reject the blessings of bread over coins” (2026): a cardboard sign and a ninja mask label, scanner art by Gianni Arone"
   },
   {
    "title": "optimize talent is an inside job",
    "series": "Scanman",
    "year": 2026,
-   "src": "/img/art/sr/2bd9e8ed41b70cef.jpg",
+   "src": "/img/art/sr/gianni-arone-optimize-talent-is-an-inside-job-2bd9e8.jpg",
    "w": 5100,
    "h": 7020,
    "url": "https://superrare.com/artwork/eth/0x3576Bb77Afe26dDb293DF7a920c1AA993CcE6f1a/5",
    "description": "scan of ripped vintage poster, jacket from ebay",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-2bd9e8ed41b70cef.webp"
+   "thumb": "/img/art/thumb/gianni-arone-optimize-talent-is-an-inside-job-2bd9e8-thumb.webp",
+   "id": "2bd9e8ed41b70cef",
+   "alt": "“optimize talent is an inside job” (2026): a torn WANTED poster over a black jacket, scanner art by Gianni Arone"
   },
   {
    "title": "blame it on byzantine, a fault, a tolerance",
    "series": "Digital works",
    "year": 2026,
-   "src": "/img/art/sr/54e948d04d674188.jpg",
+   "src": "/img/art/sr/gianni-arone-blame-it-on-byzantine-a-fault-a-tolerance-54e948.jpg",
    "w": 5100,
    "h": 7020,
    "url": "https://superrare.com/artwork/eth/0x3576Bb77Afe26dDb293DF7a920c1AA993CcE6f1a/4",
    "description": "scan of antique wood letterpress letter holder, three wood balls, dried skins and stems of grape avocado and pear, pin from fren, antique glass and bronze, personal fingers, dust, hair",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-54e948d04d674188.webp"
+   "thumb": "/img/art/thumb/gianni-arone-blame-it-on-byzantine-a-fault-a-tolerance-54e948-thumb.webp",
+   "id": "54e948d04d674188",
+   "alt": "“blame it on byzantine, a fault, a tolerance” (2026): twigs, dried leaves and wooden balls in a letterpress tray, digital art by Gianni Arone"
   },
   {
    "title": "some paint you can't swallow, my dove",
    "series": "Scanman",
    "year": 2026,
-   "src": "/img/art/sr/24a7e674c677ba41.jpg",
+   "src": "/img/art/sr/gianni-arone-some-paint-you-cant-swallow-my-dove-24a7e6.jpg",
    "w": 5100,
    "h": 7020,
    "url": "https://superrare.com/artwork/eth/0x3576Bb77Afe26dDb293DF7a920c1AA993CcE6f1a/3",
    "description": "scan of two art push pins, a bent paperclip, ashes, paint roller tin",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-24a7e674c677ba41.webp"
+   "thumb": "/img/art/thumb/gianni-arone-some-paint-you-cant-swallow-my-dove-24a7e6-thumb.webp",
+   "id": "24a7e674c677ba41",
+   "alt": "“some paint you can't swallow, my dove” (2026): pins, a paperclip and ashes on grey, scanner art by Gianni Arone"
   },
   {
    "title": "lyrical vampyres",
    "series": "Scanman",
    "year": 2026,
-   "src": "/img/art/sr/a2d8ed45f954431c.jpg",
+   "src": "/img/art/sr/gianni-arone-lyrical-vampyres-a2d8ed.jpg",
    "w": 5100,
    "h": 7020,
    "url": "https://superrare.com/artwork/eth/0x3576Bb77Afe26dDb293DF7a920c1AA993CcE6f1a/2",
    "description": "scan of vintage plastic toy, contemporary plastic toy, dried avocado skin, stickers, antique fountain pens",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-a2d8ed45f954431c.webp"
+   "thumb": "/img/art/thumb/gianni-arone-lyrical-vampyres-a2d8ed-thumb.webp",
+   "id": "a2d8ed45f954431c",
+   "alt": "“lyrical vampyres” (2026): two tiny toys, a rusted scrap and strips of white tape, scanner art by Gianni Arone"
   },
   {
    "title": "the extraordinary rendition of mr. langley",
    "series": "Scanman",
    "year": 2026,
-   "src": "/img/art/sr/8c4244eb5279c66b.jpg",
+   "src": "/img/art/sr/gianni-arone-the-extraordinary-rendition-of-mr-langley-8c4244.jpg",
    "w": 5100,
    "h": 7020,
    "url": "https://superrare.com/artwork/eth/0x3576Bb77Afe26dDb293DF7a920c1AA993CcE6f1a/1",
    "description": "Scan of zip ties forming a 16 pointed star.",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-8c4244eb5279c66b.webp"
+   "thumb": "/img/art/thumb/gianni-arone-the-extraordinary-rendition-of-mr-langley-8c4244-thumb.webp",
+   "id": "8c4244eb5279c66b",
+   "alt": "“the extraordinary rendition of mr. langley” (2026): clear zip ties forming a sixteen-pointed star, scanner art by Gianni Arone"
   },
   {
    "title": "AR PSY OP",
    "series": "Digital works",
    "year": 2026,
-   "src": "/img/art/sr/1142fa5fe6343c59.jpg",
+   "src": "/img/art/sr/gianni-arone-ar-psy-op-1142fa.jpg",
    "w": 2221,
    "h": 2422,
    "url": "https://superrare.com/artwork/eth/0x9a8AA80477773522653DeE2D7e21d6a3ab6F3799/9",
    "description": "DARPA N3 \nMOCKINGBIRD",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-1142fa5fe6343c59.webp"
+   "thumb": "/img/art/thumb/gianni-arone-ar-psy-op-1142fa-thumb.webp",
+   "id": "1142fa5fe6343c59",
+   "alt": "“AR PSY OP” (2026): an ink portrait of a smiling face with blue paint, digital art by Gianni Arone"
   },
   {
    "title": "four and twenty SR-71 blackbirds baked in a pie...",
    "series": "Paintings",
    "year": 2026,
-   "src": "/img/art/sr/f7375e2a1a9f4fe2.jpg",
+   "src": "/img/art/sr/gianni-arone-four-and-twenty-sr-71-blackbirds-baked-in-a-pie-f7375e.jpg",
    "w": 2243,
    "h": 2804,
    "url": "https://superrare.com/artwork/eth/0x6B91C902796448A06519ACFFE1E6eb4Ae3a5CDD9/10",
    "description": "network effect of common prayer and meditation, complete breath",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-f7375e2a1a9f4fe2.webp"
+   "thumb": "/img/art/thumb/gianni-arone-four-and-twenty-sr-71-blackbirds-baked-in-a-pie-f7375e-thumb.webp",
+   "id": "f7375e2a1a9f4fe2",
+   "alt": "“four and twenty SR-71 blackbirds baked in a pie...” (2026): the word EXIT over a palm tree sunset, painting by Gianni Arone"
   },
   {
    "title": "I'll never forget where you're at",
    "series": "Paperworks",
    "year": 2026,
-   "src": "/img/art/sr/d18702dce1dcf9f8.jpg",
+   "src": "/img/art/sr/gianni-arone-ill-never-forget-where-youre-at-d18702.jpg",
    "w": 2284,
    "h": 3045,
    "url": "https://superrare.com/artwork/eth/0x9a8AA80477773522653DeE2D7e21d6a3ab6F3799/8",
    "description": "XI XI\n",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-d18702dce1dcf9f8.webp"
+   "thumb": "/img/art/thumb/gianni-arone-ill-never-forget-where-youre-at-d18702-thumb.webp",
+   "id": "d18702dce1dcf9f8",
+   "alt": "“I'll never forget where you're at” (2026): a pop photo of two women taped to a black page, paper collage by Gianni Arone"
   },
   {
    "title": "S U P E R L U M I N A L",
    "series": "Collage",
    "year": 2026,
-   "src": "/img/art/sr/6b543660265c3836.jpg",
+   "src": "/img/art/sr/gianni-arone-superluminal-6b5436.jpg",
    "w": 2296,
    "h": 2943,
    "url": "https://superrare.com/artwork/eth/0x9a8AA80477773522653DeE2D7e21d6a3ab6F3799/7",
    "description": "A Waking Life",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-6b543660265c3836.webp"
+   "thumb": "/img/art/thumb/gianni-arone-superluminal-6b5436-thumb.webp",
+   "id": "6b543660265c3836",
+   "alt": "“SUPERLUMINAL” (2026): abstract paint strokes under the words Why do you dream, collage by Gianni Arone"
   },
   {
    "title": "Earth Dogs",
    "series": "Illustration",
    "year": 2026,
-   "src": "/img/art/sr/d3eee135b096c166.jpg",
+   "src": "/img/art/sr/gianni-arone-earth-dogs-d3eee1.jpg",
    "w": 3056,
    "h": 3056,
    "url": "https://superrare.com/artwork/eth/0x9a8AA80477773522653DeE2D7e21d6a3ab6F3799/6",
    "description": "Love Is",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-d3eee135b096c166.webp"
+   "thumb": "/img/art/thumb/gianni-arone-earth-dogs-d3eee1-thumb.webp",
+   "id": "d3eee135b096c166",
+   "alt": "“Earth Dogs” (2026): line drawings of dogs on paper, illustration by Gianni Arone"
   },
   {
    "title": "JOAN I",
    "series": "Collage",
    "year": 2026,
-   "src": "/img/art/sr/2528e0c3a5a696ca.jpg",
+   "src": "/img/art/sr/gianni-arone-joan-i-2528e0.jpg",
    "w": 3056,
    "h": 3056,
    "url": "https://superrare.com/artwork/eth/0x9a8AA80477773522653DeE2D7e21d6a3ab6F3799/5",
    "description": "Joan of Arc Cannon",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-2528e0c3a5a696ca.webp"
+   "thumb": "/img/art/thumb/gianni-arone-joan-i-2528e0-thumb.webp",
+   "id": "2528e0c3a5a696ca",
+   "alt": "“JOAN I” (2026): a torn photo portrait and paint on canvas, collage by Gianni Arone"
   },
   {
    "title": "JOAN II",
    "series": "Drawing",
    "year": 2026,
-   "src": "/img/art/sr/2bdcbc6673fd3714.jpg",
+   "src": "/img/art/sr/gianni-arone-joan-ii-2bdcbc.jpg",
    "w": 3056,
    "h": 3056,
    "url": "https://superrare.com/artwork/eth/0x9a8AA80477773522653DeE2D7e21d6a3ab6F3799/4",
    "description": "Joan of Arc Cannon",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-2bdcbc6673fd3714.webp"
+   "thumb": "/img/art/thumb/gianni-arone-joan-ii-2bdcbc-thumb.webp",
+   "id": "2bdcbc6673fd3714",
+   "alt": "“JOAN II” (2026): a hooded face in blue pencil, drawing by Gianni Arone"
   },
   {
    "title": "CIVILITY",
    "series": "Drawing",
    "year": 2026,
-   "src": "/img/art/sr/f97fc5d23b7643df.jpg",
+   "src": "/img/art/sr/gianni-arone-civility-f97fc5.jpg",
    "w": 3056,
    "h": 3056,
    "url": "https://superrare.com/artwork/eth/0x9a8AA80477773522653DeE2D7e21d6a3ab6F3799/3",
    "description": "Each One A Complete,\nConcise Manual\n\nSame, cloth bound\nThe Environment\nof Ideas on \nEvery Man\n\nby name",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-f97fc5d23b7643df.webp"
+   "thumb": "/img/art/thumb/gianni-arone-civility-f97fc5-thumb.webp",
+   "id": "f97fc5d23b7643df",
+   "alt": "“CIVILITY” (2026): pale blue paint and marks on canvas, drawing by Gianni Arone"
   },
   {
    "title": "SEASONS GREETINGS",
    "series": "Digital works",
    "year": 2026,
-   "src": "/img/art/sr/20f91faf0aedc52a.jpg",
+   "src": "/img/art/sr/gianni-arone-seasons-greetings-20f91f.jpg",
    "w": 2583,
    "h": 2516,
    "url": "https://superrare.com/artwork/eth/0x6B91C902796448A06519ACFFE1E6eb4Ae3a5CDD9/9",
    "description": "Of what no thought of the heart has comprehended\nOf what no eye of an angel has ever seen\nSeasons Greetings\nEternally\n",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-20f91faf0aedc52a.webp"
+   "thumb": "/img/art/thumb/gianni-arone-seasons-greetings-20f91f-thumb.webp",
+   "id": "20f91faf0aedc52a",
+   "alt": "“SEASONS GREETINGS” (2026): a blue horse head among layered marks, digital art by Gianni Arone"
   },
   {
    "title": "C I A C A D A ",
    "series": "Assemblage",
    "year": 2026,
-   "src": "/img/art/sr/6fc3ea9002a6a983.jpg",
+   "src": "/img/art/sr/gianni-arone-ciacada-6fc3ea.jpg",
    "w": 3056,
    "h": 3056,
    "url": "https://superrare.com/artwork/eth/0x6B91C902796448A06519ACFFE1E6eb4Ae3a5CDD9/8",
    "description": "Assemblage / collage.\nArtists Frame.\n2018",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-6fc3ea9002a6a983.webp"
+   "thumb": "/img/art/thumb/gianni-arone-ciacada-6fc3ea-thumb.webp",
+   "id": "6fc3ea9002a6a983",
+   "alt": "“CIACADA” (2026): a framed collage of newspaper clippings, assemblage by Gianni Arone"
   },
   {
    "title": "FAKE SEAT",
    "series": "Assemblage",
    "year": 2026,
-   "src": "/img/art/sr/f7817a7c5f87d640.jpg",
+   "src": "/img/art/sr/gianni-arone-fake-seat-f7817a.jpg",
    "w": 3056,
    "h": 3056,
    "url": "https://superrare.com/artwork/eth/0x6B91C902796448A06519ACFFE1E6eb4Ae3a5CDD9/7",
    "description": "Found seat from bar next door that burned down.\n\nFound materials.\n\n2026",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-f7817a7c5f87d640.webp"
+   "thumb": "/img/art/thumb/gianni-arone-fake-seat-f7817a-thumb.webp",
+   "id": "f7817a7c5f87d640",
+   "alt": "“FAKE SEAT” (2026): a burned seat covered in found scraps, assemblage by Gianni Arone"
   },
   {
    "title": "follow the water for fools who drink money",
    "series": "Digital works",
    "year": 2026,
-   "src": "/img/art/sr/edbad1fa56f81d8c.jpg",
+   "src": "/img/art/sr/gianni-arone-follow-the-water-for-fools-who-drink-money-edbad1.jpg",
    "w": 7777,
    "h": 7777,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/117",
    "description": "message in a bottle\n",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-edbad1fa56f81d8c.webp"
+   "thumb": "/img/art/thumb/gianni-arone-follow-the-water-for-fools-who-drink-money-edbad1-thumb.webp",
+   "id": "edbad1fa56f81d8c",
+   "alt": "“follow the water for fools who drink money” (2026): a small red and blue naive logo on white, digital art by Gianni Arone"
   },
   {
    "title": "O V E R S E E R   I I",
    "series": "Paintings",
    "year": 2026,
-   "src": "/img/art/sr/20ecb870e26cede0.jpg",
+   "src": "/img/art/sr/gianni-arone-overseer-ii-20ecb8.jpg",
    "w": 1744,
    "h": 2390,
    "url": "https://superrare.com/artwork/eth/0x6B91C902796448A06519ACFFE1E6eb4Ae3a5CDD9/6",
    "description": "But if the watchman see the sword come, and blow not the trumpet, and the people be not warned; if the sword come, and take any person from among them, he is taken away in his iniquity; but his blood ",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-20ecb870e26cede0.webp"
+   "thumb": "/img/art/thumb/gianni-arone-overseer-ii-20ecb8-thumb.webp",
+   "id": "20ecb870e26cede0",
+   "alt": "“OVERSEER II” (2026): a standing figure with a cane in black and turquoise, painting by Gianni Arone"
   },
   {
    "title": "Be Here Now",
    "series": "Digital works",
    "year": 2026,
-   "src": "/img/art/sr/6329c359c35477e5.jpg",
+   "src": "/img/art/sr/gianni-arone-be-here-now-6329c3.jpg",
    "w": 3024,
    "h": 4032,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/112",
    "description": "John 1:23",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-6329c359c35477e5.webp"
+   "thumb": "/img/art/thumb/gianni-arone-be-here-now-6329c3-thumb.webp",
+   "id": "6329c359c35477e5",
+   "alt": "“Be Here Now” (2026): a collaged portrait of a woman touching her lip, digital art by Gianni Arone"
   },
   {
    "title": "G E N E S I S",
    "series": "Digital works",
    "year": 2026,
-   "src": "/img/art/sr/5a531ce03c4c809b.jpg",
+   "src": "/img/art/sr/gianni-arone-genesis-5a531c.jpg",
    "w": 1112,
    "h": 1112,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/110",
    "description": "In the beginning God created the heaven and the earth.\n\nAnd the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-5a531ce03c4c809b.webp"
+   "thumb": "/img/art/thumb/gianni-arone-genesis-5a531c-thumb.webp",
+   "id": "5a531ce03c4c809b",
+   "alt": "“GENESIS” (2026): an entirely black field, digital art by Gianni Arone"
   },
   {
    "title": "message me",
    "series": "Digital works",
    "year": 2026,
-   "src": "/img/art/sr/85124ca62c3a38bb.jpg",
+   "src": "/img/art/sr/gianni-arone-message-me-85124c.jpg",
    "w": 800,
    "h": 800,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/108",
    "description": "anonymous messenger\nfaraday.cam (built by lovebeing)",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-85124ca62c3a38bb.webp"
+   "thumb": "/img/art/thumb/gianni-arone-message-me-85124c-thumb.webp",
+   "id": "85124ca62c3a38bb",
+   "alt": "“message me” (2026): a glitch portrait with a blue nose and green skin, digital art by Gianni Arone"
   },
   {
    "title": "Saint Aquatic",
    "series": "Illustration",
    "year": 2026,
-   "src": "/img/art/sr/ec912af5049a01da.jpg",
+   "src": "/img/art/sr/gianni-arone-saint-aquatic-ec912a.jpg",
    "w": 2048,
    "h": 2048,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/104",
    "description": "Where two or more are gathered, we find the water of life, and the joy of living - is truly in the giving.  \n\nDedicated to Love, \nEternal Gratitude ",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-ec912af5049a01da.webp"
+   "thumb": "/img/art/thumb/gianni-arone-saint-aquatic-ec912a-thumb.webp",
+   "id": "ec912af5049a01da",
+   "alt": "“Saint Aquatic” (2026): a green face in rippling color bands, illustration by Gianni Arone"
   },
   {
    "title": "mustard s33d heartbeat",
    "series": "Digital works",
    "year": 2026,
-   "src": "/img/art/sr/43a1b10e15e5414a.jpg",
+   "src": "/img/art/sr/gianni-arone-mustard-s33d-heartbeat-43a1b1.jpg",
    "w": 2048,
    "h": 2048,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/103",
    "description": "Isaiah 54:7\nDigital Illustration | 2026",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-43a1b10e15e5414a.webp"
+   "thumb": "/img/art/thumb/gianni-arone-mustard-s33d-heartbeat-43a1b1-thumb.webp",
+   "id": "43a1b10e15e5414a",
+   "alt": "“mustard s33d heartbeat” (2026): a soft-focus face with a green dot on the forehead, digital art by Gianni Arone"
   },
   {
    "title": "REMOTE VIEWING AND THE INTERNET OF THINGS",
    "series": "DARPA",
    "year": 2025,
-   "src": "/img/art/sr/77eae0c047fecdac.jpg",
+   "src": "/img/art/sr/gianni-arone-remote-viewing-and-the-internet-of-things-77eae0.jpg",
    "w": 2000,
    "h": 2300,
    "url": "https://superrare.com/artwork/eth/0xd0BfC28b1F3C470A3068cE27e84F393CD69DAC69/11",
    "description": "Read into the work,\nWrite, Ars Est Celare Artem\nTENET VERITAS RADAR\nWANDBREAKER ACO",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-77eae0c047fecdac.webp"
+   "thumb": "/img/art/thumb/gianni-arone-remote-viewing-and-the-internet-of-things-77eae0-thumb.webp",
+   "id": "77eae0c047fecdac",
+   "alt": "“REMOTE VIEWING AND THE INTERNET OF THINGS” (2025): field notes, figures and symbols in ink, digital illustration by Gianni Arone"
   },
   {
    "title": "TENET, RETURNING FROM PROJECT SERPO",
    "series": "DARPA",
    "year": 2025,
-   "src": "/img/art/sr/c98a033d99d1454f.jpg",
+   "src": "/img/art/sr/gianni-arone-tenet-returning-from-project-serpo-c98a03.jpg",
    "w": 5555,
    "h": 5555,
    "url": "https://superrare.com/artwork/eth/0xd0BfC28b1F3C470A3068cE27e84F393CD69DAC69/8",
    "description": "The perception of time travel is at a moments notice",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-c98a033d99d1454f.webp"
+   "thumb": "/img/art/thumb/gianni-arone-tenet-returning-from-project-serpo-c98a03-thumb.webp",
+   "id": "c98a033d99d1454f",
+   "alt": "“TENET, RETURNING FROM PROJECT SERPO” (2025): dancing figures in blue, red and black, digital illustration by Gianni Arone"
   },
   {
    "title": "DIVINE PROTECTION WHILE MOVING THROUGH THE SUPERFORMS",
    "series": "DARPA",
    "year": 2025,
-   "src": "/img/art/sr/4dbb96f9bd1abd59.jpg",
+   "src": "/img/art/sr/gianni-arone-divine-protection-while-moving-through-the-superforms-4dbb96.jpg",
    "w": 5555,
    "h": 5555,
    "url": "https://superrare.com/artwork/eth/0xd0BfC28b1F3C470A3068cE27e84F393CD69DAC69/5",
    "description": "DARPA black ops asset, Adaptive Capabilities Office Test Subject\nF-104 Starfighter Interceptor Variant Class Live Round Training\nCIA Special Activities Division Covert Communications Group\nG0DSP33D\nPr",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-4dbb96f9bd1abd59.webp"
+   "thumb": "/img/art/thumb/gianni-arone-divine-protection-while-moving-through-the-superforms-4dbb96-thumb.webp",
+   "id": "4dbb96f9bd1abd59",
+   "alt": "“DIVINE PROTECTION WHILE MOVING THROUGH THE SUPERFORMS” (2025): tangled line figures on peach, digital illustration by Gianni Arone"
   },
   {
    "title": "DARPA: ACO | smowl simulator ",
    "series": "DARPA",
    "year": 2025,
-   "src": "/img/art/sr/9f047499c77369b4.jpg",
+   "src": "/img/art/sr/gianni-arone-darpa-aco-smowl-simulator-9f0474.jpg",
    "w": 2048,
    "h": 2048,
    "url": "https://superrare.com/artwork/eth/0xd0BfC28b1F3C470A3068cE27e84F393CD69DAC69/2",
    "description": "About the Adaptive Capabilities Office\nWorking closely with our nation’s military services, the Adaptive Capabilities Office (ACO) helps program managers turn ideas into impact and transition new tech",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-9f047499c77369b4.webp"
+   "thumb": "/img/art/thumb/gianni-arone-darpa-aco-smowl-simulator-9f0474-thumb.webp",
+   "id": "9f047499c77369b4",
+   "alt": "“DARPA: ACO | smowl simulator” (2025): mechanical flowers on a pink sports court, digital illustration by Gianni Arone"
   },
   {
    "title": "CRUST STATION",
    "series": "Digital works",
    "year": 2025,
-   "src": "/img/art/sr/22fcde1a445f0333.jpg",
+   "src": "/img/art/sr/gianni-arone-crust-station-22fcde.jpg",
    "w": 500,
    "h": 662,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/97",
    "description": "Iteration of Inner Workings, The Muse Abides",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-22fcde1a445f0333.webp"
+   "thumb": "/img/art/thumb/gianni-arone-crust-station-22fcde-thumb.webp",
+   "id": "22fcde1a445f0333",
+   "alt": "“CRUST STATION” (2025): a dotted white portrait on black, digital art by Gianni Arone"
   },
   {
    "title": "Quantum Coherence",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/abd3cfa8409d19f4.jpg",
+   "src": "/img/art/sr/gianni-arone-quantum-coherence-abd3cf.jpg",
    "w": 4444,
    "h": 4444,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/89",
    "description": "Illustration after Degas.\n\n▀██▀─▄███▄─▀██─██▀██▀▀█\n─██─███─███─██─██─██▄█\n─██─▀██▄██▀─▀█▄█▀─██▀█\n▄██▄▄█▀▀▀─────▀──▄██▄▄█",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-abd3cfa8409d19f4.webp"
+   "thumb": "/img/art/thumb/gianni-arone-quantum-coherence-abd3cf-thumb.webp",
+   "id": "abd3cfa8409d19f4",
+   "alt": "“Quantum Coherence” (2023): a horned face built from overlapping shapes, digital art by Gianni Arone"
   },
   {
    "title": "SHE DREAMS IN DIGITAL",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/5b9fc4ad2b2d2488.jpg",
+   "src": "/img/art/sr/gianni-arone-she-dreams-in-digital-5b9fc4.jpg",
    "w": 900,
    "h": 1120,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/88",
    "description": "Mixed Media 2023",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-5b9fc4ad2b2d2488.webp"
+   "thumb": "/img/art/thumb/gianni-arone-she-dreams-in-digital-5b9fc4-thumb.webp",
+   "id": "5b9fc4ad2b2d2488",
+   "alt": "“SHE DREAMS IN DIGITAL” (2023): a dense red and violet figure composition, digital art by Gianni Arone"
   },
   {
    "title": "SOUL TECHNIQUES",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/77116f81452d879d.jpg",
+   "src": "/img/art/sr/gianni-arone-soul-techniques-77116f.jpg",
    "w": 1455,
    "h": 1080,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/81",
    "description": "Illustration 2023\n\n▀██▀─▄███▄─▀██─██▀██▀▀█\n─██─███─███─██─██─██▄█\n─██─▀██▄██▀─▀█▄█▀─██▀█\n▄██▄▄█▀▀▀─────▀──▄██▄▄█\n",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-77116f81452d879d.webp"
+   "thumb": "/img/art/thumb/gianni-arone-soul-techniques-77116f-thumb.webp",
+   "id": "77116f81452d879d",
+   "alt": "“SOUL TECHNIQUES” (2023): two faces in green and blue brushwork, digital art by Gianni Arone"
   },
   {
    "title": "The Audience Remains Curious",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/80e9f2cce1dc67e7.jpg",
+   "src": "/img/art/sr/gianni-arone-the-audience-remains-curious-80e9f2.jpg",
    "w": 1274,
    "h": 1570,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/80",
    "description": "Illustration, collage, pixelsorting\n2023\n\n\"we see the dots light up\"\n\n\n\n\n▀██▀─▄███▄─▀██─██▀██▀▀█\n─██─███─███─██─██─██▄█\n─██─▀██▄██▀─▀█▄█▀─██▀█\n▄██▄▄█▀▀▀─────▀──▄██▄▄█\n",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-80e9f2cce1dc67e7.webp"
+   "thumb": "/img/art/thumb/gianni-arone-the-audience-remains-curious-80e9f2-thumb.webp",
+   "id": "80e9f2cce1dc67e7",
+   "alt": "“The Audience Remains Curious” (2023): a pixel-sorted collage in pink and black, digital art by Gianni Arone"
   },
   {
    "title": "\"OMG DESK!  AGAIN?!\"",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/40ab3e0e513202c4.jpg",
+   "src": "/img/art/sr/gianni-arone-omg-desk-again-40ab3e.jpg",
    "w": 1000,
    "h": 562,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/74",
    "description": "Shot footage | Digital \n2023\n.gif\n\n▀██▀─▄███▄─▀██─██▀██▀▀█\n─██─███─███─██─██─██▄█\n─██─▀██▄██▀─▀█▄█▀─██▀█\n▄██▄▄█▀▀▀─────▀──▄██▄▄█\n",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-40ab3e0e513202c4.webp"
+   "thumb": "/img/art/thumb/gianni-arone-omg-desk-again-40ab3e-thumb.webp",
+   "id": "40ab3e0e513202c4",
+   "alt": "“OMG DESK! AGAIN?!” (2023): a glitched desk with a keyboard and floating ball, digital art by Gianni Arone"
   },
   {
    "title": "The Subtle Ways of Being Fierce",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/d8420fd49c07da98.jpg",
+   "src": "/img/art/sr/gianni-arone-the-subtle-ways-of-being-fierce-d8420f.jpg",
    "w": 2873,
    "h": 4032,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/65",
    "description": "\"The Subtle Ways of Being Fierce\"\nModel:  Karen Y.\nPolaroid, Mixed Media, Digital | 2023\n",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-d8420fd49c07da98.webp"
+   "thumb": "/img/art/thumb/gianni-arone-the-subtle-ways-of-being-fierce-d8420f-thumb.webp",
+   "id": "d8420fd49c07da98",
+   "alt": "“The Subtle Ways of Being Fierce” (2023): an orange-lit portrait of a woman with her hand to her face, digital art by Gianni Arone"
   },
   {
    "title": "HERE ARE THE RULES",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/1fa0557f8b5eda46.jpg",
+   "src": "/img/art/sr/gianni-arone-here-are-the-rules-1fa055.jpg",
    "w": 1500,
    "h": 1920,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/60",
    "description": "Mixed Media\nOil Paint, Fabric, Digital 2023\n\n▀██▀─▄███▄─▀██─██▀██▀▀█\n─██─███─███─██─██─██▄█\n─██─▀██▄██▀─▀█▄█▀─██▀█\n▄██▄▄█▀▀▀─────▀──▄██▄▄█\n",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-1fa0557f8b5eda46.webp"
+   "thumb": "/img/art/thumb/gianni-arone-here-are-the-rules-1fa055-thumb.webp",
+   "id": "1fa0557f8b5eda46",
+   "alt": "“HERE ARE THE RULES” (2023): a covered face under looping spray paint, digital art by Gianni Arone"
   },
   {
    "title": "The Scream",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/4a1313bfcec8a842.jpg",
+   "src": "/img/art/sr/gianni-arone-the-scream-4a1313.jpg",
    "w": 800,
    "h": 800,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/52",
    "description": "After Edvard Munch\nDigital Painting and illustration\nPixlsorting, fx \n2023\n\n",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-4a1313bfcec8a842.webp"
+   "thumb": "/img/art/thumb/gianni-arone-the-scream-4a1313-thumb.webp",
+   "id": "4a1313bfcec8a842",
+   "alt": "“The Scream” (2023): a screaming figure in warped color bands, digital art by Gianni Arone"
   },
   {
    "title": "Waiting In Line At Space Mountain",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/d02c126db327287e.jpg",
+   "src": "/img/art/sr/gianni-arone-waiting-in-line-at-space-mountain-d02c12.jpg",
    "w": 2000,
    "h": 2300,
    "url": "https://superrare.com/artwork/eth/0x192b5Cb28023BcC750DAa21c9CF552bF1a8bDbe6/6",
    "description": "▀██▀─▄███▄─▀██─██▀██▀▀█\n─██─███─███─██─██─██▄█\n─██─▀██▄██▀─▀█▄█▀─██▀█\n▄██▄▄█▀▀▀─────▀──▄██▄▄█\n",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-d02c126db327287e.webp"
+   "thumb": "/img/art/thumb/gianni-arone-waiting-in-line-at-space-mountain-d02c12-thumb.webp",
+   "id": "d02c126db327287e",
+   "alt": "“Waiting In Line At Space Mountain” (2023): two masked profiles with mouse ears, on red, digital art by Gianni Arone"
   },
   {
    "title": "JITTERBUGS",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/a0208f4030776edb.jpg",
+   "src": "/img/art/sr/gianni-arone-jitterbugs-a0208f.jpg",
    "w": 2000,
    "h": 2300,
    "url": "https://superrare.com/artwork/eth/0x192b5Cb28023BcC750DAa21c9CF552bF1a8bDbe6/5",
    "description": "▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐\n▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐▐▐▐█████████████████▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐███████▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐█████▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-a0208f4030776edb.webp"
+   "thumb": "/img/art/thumb/gianni-arone-jitterbugs-a0208f-thumb.webp",
+   "id": "a0208f4030776edb",
+   "alt": "“JITTERBUGS” (2023): two skull-faced men in polka dots, digital art by Gianni Arone"
   },
   {
    "title": "CONDO",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/77189e871dfe0f13.jpg",
+   "src": "/img/art/sr/gianni-arone-condo-77189e.jpg",
    "w": 2048,
    "h": 2048,
    "url": "https://superrare.com/artwork/eth/0x192b5Cb28023BcC750DAa21c9CF552bF1a8bDbe6/4",
    "description": "▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐\n▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐▐▐▐█████████████████▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐███████▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐█████▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-77189e871dfe0f13.webp"
+   "thumb": "/img/art/thumb/gianni-arone-condo-77189e-thumb.webp",
+   "id": "77189e871dfe0f13",
+   "alt": "“CONDO” (2023): two blurred, colorful faces on ochre, digital art by Gianni Arone"
   },
   {
    "title": "NATHANIEL MARY QUINN",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/39b0dbbd85e426b0.jpg",
+   "src": "/img/art/sr/gianni-arone-nathaniel-mary-quinn-39b0db.jpg",
    "w": 2048,
    "h": 2048,
    "url": "https://superrare.com/artwork/eth/0x192b5Cb28023BcC750DAa21c9CF552bF1a8bDbe6/3",
    "description": "▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐\n▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐▐▐▐█████████████████▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐███████▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐█████▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-39b0dbbd85e426b0.webp"
+   "thumb": "/img/art/thumb/gianni-arone-nathaniel-mary-quinn-39b0db-thumb.webp",
+   "id": "39b0dbbd85e426b0",
+   "alt": "“NATHANIEL MARY QUINN” (2023): two red faces in hats, on blue, digital art by Gianni Arone"
   },
   {
    "title": "MUSEUM",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/aba33588737f657e.jpg",
+   "src": "/img/art/sr/gianni-arone-museum-aba335.jpg",
    "w": 2000,
    "h": 2300,
    "url": "https://superrare.com/artwork/eth/0x192b5Cb28023BcC750DAa21c9CF552bF1a8bDbe6/2",
    "description": "▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐\n▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐▐▐▐█████████████████▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐███████▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐█████▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-aba33588737f657e.webp"
+   "thumb": "/img/art/thumb/gianni-arone-museum-aba335-thumb.webp",
+   "id": "aba33588737f657e",
+   "alt": "“MUSEUM” (2023): two men in black hats smoking, on orange, digital art by Gianni Arone"
   },
   {
    "title": "WILD BOIS",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/8d519ccf0080063f.jpg",
+   "src": "/img/art/sr/gianni-arone-wild-bois-8d519c.jpg",
    "w": 2000,
    "h": 2300,
    "url": "https://superrare.com/artwork/eth/0x192b5Cb28023BcC750DAa21c9CF552bF1a8bDbe6/1",
    "description": "▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐\n▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐▐▐▐█████████████████▐▐▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐▐███████▐▐▐▐▐▐█████████▐▐▐▐▐▐▐▐ \n▐▐▐▐▐▐▐▐▐█████▐▐▐▐▐▐▐▐▐▐▐▐▐▐█████",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-8d519ccf0080063f.webp"
+   "thumb": "/img/art/thumb/gianni-arone-wild-bois-8d519c-thumb.webp",
+   "id": "8d519ccf0080063f",
+   "alt": "“WILD BOIS” (2023): two dotted profiles in white and violet, on orange, digital art by Gianni Arone"
   },
   {
    "title": "H E X A G R A M",
    "series": "Digital works",
    "year": 2023,
-   "src": "/img/art/sr/868e47ad12a5c4c6.jpg",
+   "src": "/img/art/sr/gianni-arone-hexagram-868e47.jpg",
    "w": 2000,
    "h": 2000,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/47",
    "description": "░░░░░░░░░░░░░░░░▓██████▓▓▓░░░░░░░░░░░░░░░\n░░░░░░░░░░░░░█████▓▓█████████▓░░░░░░░░░░░\n░░░░░░░░░░█████▓░░▓█████████████░░░░░░░░░\n░░░░░░░░▓███▓░░░▓█████████████████░░░░░░░\n░░░░░░░███▓░░░░░████████████████",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-868e47ad12a5c4c6.webp"
+   "thumb": "/img/art/thumb/gianni-arone-hexagram-868e47-thumb.webp",
+   "id": "868e47ad12a5c4c6",
+   "alt": "“HEXAGRAM” (2023): a fractured figure in blue, red and gold, digital art by Gianni Arone"
   },
   {
    "title": "M O N U M E N T S",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/b2ab203932580c8a.jpg",
+   "src": "/img/art/sr/gianni-arone-monuments-b2ab20.jpg",
    "w": 1000,
    "h": 1150,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/45",
    "description": "New Thought Nightrider\nHurling Through Like Bats From A Shotgun\nHomeruns Of Homecomings\nConnecting Cosmic Neural Pathways,\nOr How Happenstance Happens\nAnonamly Architechts\nand Sideways Soothsayers\nMin",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-b2ab203932580c8a.webp"
+   "thumb": "/img/art/thumb/gianni-arone-monuments-b2ab20-thumb.webp",
+   "id": "b2ab203932580c8a",
+   "alt": "“MONUMENTS” (2022): a dark figure with a staff in high contrast, digital art by Gianni Arone"
   },
   {
    "title": "I Watched Him Walk Like  A King, While I Sat At The Portal",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/3a65853878725264.jpg",
+   "src": "/img/art/sr/gianni-arone-i-watched-him-walk-like-a-king-while-i-sat-at-the-portal-3a6585.jpg",
    "w": 5760,
    "h": 4160,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/42",
    "description": "memory vessel",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-3a65853878725264.webp"
+   "thumb": "/img/art/thumb/gianni-arone-i-watched-him-walk-like-a-king-while-i-sat-at-the-portal-3a6585-thumb.webp",
+   "id": "3a65853878725264",
+   "alt": "“I Watched Him Walk Like A King, While I Sat At The Portal” (2022): a crowded gathering in loose paint and line, digital art by Gianni Arone"
   },
   {
    "title": "India Gulf Niner Niner is Buddy Spiked!",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/28da220d031180da.jpg",
+   "src": "/img/art/sr/gianni-arone-india-gulf-niner-niner-is-buddy-spiked-28da22.jpg",
    "w": 2048,
    "h": 2048,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/41",
    "description": "Illustration | 2022",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-28da220d031180da.webp"
+   "thumb": "/img/art/thumb/gianni-arone-india-gulf-niner-niner-is-buddy-spiked-28da22-thumb.webp",
+   "id": "28da220d031180da",
+   "alt": "“India Gulf Niner Niner is Buddy Spiked!” (2022): a yellow skull inside a dark hood, on red, digital art by Gianni Arone"
   },
   {
    "title": "Sherpas of Soul",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/f85ef6fdc7d7dc87.jpg",
+   "src": "/img/art/sr/gianni-arone-sherpas-of-soul-f85ef6.jpg",
    "w": 3024,
    "h": 4032,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/40",
    "description": "Wherever you go, there you are\n\nInk Illustration, Digital Post Process and Color | 2022",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-f85ef6fdc7d7dc87.webp"
+   "thumb": "/img/art/thumb/gianni-arone-sherpas-of-soul-f85ef6-thumb.webp",
+   "id": "f85ef6fdc7d7dc87",
+   "alt": "“Sherpas of Soul” (2022): three scribbled figures walking in single file, digital art by Gianni Arone"
   },
   {
    "title": "levitation of density",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/06a8621b80ae4434.jpg",
+   "src": "/img/art/sr/gianni-arone-levitation-of-density-06a862.jpg",
    "w": 3000,
    "h": 4000,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/39",
    "description": "meditation in the loudest of rooms",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-06a8621b80ae4434.webp"
+   "thumb": "/img/art/thumb/gianni-arone-levitation-of-density-06a862-thumb.webp",
+   "id": "06a8621b80ae4434",
+   "alt": "“levitation of density” (2022): a crouching bull-headed figure in brown and blue, digital art by Gianni Arone"
   },
   {
    "title": "Fools Suffer In Vanity",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/7b2a917eebead32b.jpg",
+   "src": "/img/art/sr/gianni-arone-fools-suffer-in-vanity-7b2a91.jpg",
    "w": 2048,
    "h": 2048,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/37",
    "description": "▀██▀─▄███▄─▀██─██▀██▀▀█\n─██─███─███─██─██─██▄█\n─██─▀██▄██▀─▀█▄█▀─██▀█\n▄██▄▄█▀▀▀─────▀──▄██▄▄█\n",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-7b2a917eebead32b.webp"
+   "thumb": "/img/art/thumb/gianni-arone-fools-suffer-in-vanity-7b2a91-thumb.webp",
+   "id": "7b2a917eebead32b",
+   "alt": "“Fools Suffer In Vanity” (2022): a mirrored figure between two faces, digital art by Gianni Arone"
   },
   {
    "title": "W A T C H I N G",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/d54ed51b87a986c0.jpg",
+   "src": "/img/art/sr/gianni-arone-watching-d54ed5.jpg",
    "w": 666,
    "h": 666,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/26",
    "description": "Very Interesting Dreams Last Night:\n\nI was with my brother in DTLA or a similar large city, couldn't be exactly sure - but it felt like DTLA. We were walking and ended up in an alleyway, that turned t",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-d54ed51b87a986c0.webp"
+   "thumb": "/img/art/thumb/gianni-arone-watching-d54ed5-thumb.webp",
+   "id": "d54ed51b87a986c0",
+   "alt": "“WATCHING” (2022): a dripping purple and yellow figure with glowing eyes, digital art by Gianni Arone"
   },
   {
    "title": "R E A L M S",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/36bc36faed796898.jpg",
+   "src": "/img/art/sr/gianni-arone-realms-36bc36.jpg",
    "w": 666,
    "h": 666,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/25",
    "description": "Insecure Hypocrite\nNail Biting Anxious\nFirst To Point Out\nRepetitive Dull\nSpin Cycle,\nYou Own Nothing.\nYour Flag Is Furniture.\nYour Timeless Bronze Sculpture in The Castle Courtyard is Dust In The Win",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-36bc36faed796898.webp"
+   "thumb": "/img/art/thumb/gianni-arone-realms-36bc36-thumb.webp",
+   "id": "36bc36faed796898",
+   "alt": "“REALMS” (2022): a dark silhouette with red eyes against golden smoke, digital art by Gianni Arone"
   },
   {
    "title": "C I T I Z E N   IX",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/60c918dcaf7ab475.jpg",
+   "src": "/img/art/sr/gianni-arone-citizen-ix-60c918.jpg",
    "w": 500,
    "h": 517,
    "url": "https://superrare.com/artwork/eth/0x9494Fd882b3aF075e649310e607dE03c90c7D3Cb/9",
    "description": "CITIZENS are works based off of oil paint drawings of the same name.\nWorking off scans of the drawings - which were composed of a stencil of a head and then filled with oil markings - CITIZENS further",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-60c918dcaf7ab475.webp"
+   "thumb": "/img/art/thumb/gianni-arone-citizen-ix-60c918-thumb.webp",
+   "id": "60c918dcaf7ab475",
+   "alt": "“CITIZEN IX” (2022): a scratched line profile on black, digital art by Gianni Arone"
   },
   {
    "title": "C I T I Z E N  III",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/deae20e734720d6c.jpg",
+   "src": "/img/art/sr/gianni-arone-citizen-iii-deae20.jpg",
    "w": 500,
    "h": 517,
    "url": "https://superrare.com/artwork/eth/0x9494Fd882b3aF075e649310e607dE03c90c7D3Cb/3",
    "description": "CITIZENS are works based off of oil paint drawings of the same name.\nWorking off scans of the drawings - which were composed of a stencil of a head and then filled with oil markings - CITIZENS further",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-deae20e734720d6c.webp"
+   "thumb": "/img/art/thumb/gianni-arone-citizen-iii-deae20-thumb.webp",
+   "id": "deae20e734720d6c",
+   "alt": "“CITIZEN III” (2022): a blue line profile on red, digital art by Gianni Arone"
   },
   {
    "title": "ACCOUNTABILITY",
    "series": "Illustration",
    "year": 2022,
-   "src": "/img/art/sr/50137b1826566702.jpg",
+   "src": "/img/art/sr/gianni-arone-accountability-50137b.jpg",
    "w": 8192,
    "h": 8192,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/15",
    "description": "Illustration | 2022\n__________________\n8192x8192 px\n__________________\nGIANNI ARONE | LOVEBEING",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-50137b1826566702.webp"
+   "thumb": "/img/art/thumb/gianni-arone-accountability-50137b-thumb.webp",
+   "id": "50137b1826566702",
+   "alt": "“ACCOUNTABILITY” (2022): white line figures and an alphabet on black, illustration by Gianni Arone"
   },
   {
    "title": "H",
    "series": "Digital works",
    "year": 2022,
-   "src": "/img/art/sr/457ab54f8de6d51e.jpg",
+   "src": "/img/art/sr/gianni-arone-h-457ab5.jpg",
    "w": 6000,
    "h": 9000,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/12",
    "description": "Sam says H.\nHowever I am also H.\nI am artist H.\nI am H.\nH is.\nH is transformed.\n__________\nC R Y P T 0 A R T L I V E S\n__________\nhttps://twitter.com/SBF_FTX/status/1592001631079497728",
    "sold": true,
-   "thumb": "/img/art/thumb/sr-457ab54f8de6d51e.webp"
+   "thumb": "/img/art/thumb/gianni-arone-h-457ab5-thumb.webp",
+   "id": "457ab54f8de6d51e",
+   "alt": "“H” (2022): extruded letter H shapes in outline, digital art by Gianni Arone"
   },
   {
    "title": "G U A R D R A I L",
    "series": "Illustration",
    "year": 2022,
-   "src": "/img/art/sr/67423fc1f9b01981.jpg",
+   "src": "/img/art/sr/gianni-arone-guardrail-67423f.jpg",
    "w": 5000,
    "h": 5000,
    "url": "https://superrare.com/artwork/eth/0xe348d6adE651ef5BFCAe7EEfeA537BdBcd69cdfd/10",
    "description": "Illustration | 2022\n3000x3000 px\n___________________\nOPERATING SATELLITE GALLERY OF: [ E R C 1 1 5 5 ] ONGOING INSTALLATION\n\nARTISTS: GIANNI ARONE | LOVEBEING\n\nT I T L E D: G U A R D R A I L\n\nNEXT:  h",
    "sold": false,
-   "thumb": "/img/art/thumb/sr-67423fc1f9b01981.webp"
+   "thumb": "/img/art/thumb/gianni-arone-guardrail-67423f-thumb.webp",
+   "id": "67423fc1f9b01981",
+   "alt": "“GUARDRAIL” (2022): a cubist figure with a staff, on yellow, illustration by Gianni Arone"
   }
  ],
  "fakerares": [
@@ -1068,53 +1228,59 @@
    "title": "FAKEPOTENT",
    "set": "Fake Rares S5 · C46",
    "type": "image",
-   "src": "/img/art/fakerares/FAKEPOTENT.webp",
+   "src": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-fakepotent.webp",
    "url": "https://pepe.wtf/artists/LOVEBEING",
-   "thumb": "/img/art/thumb/fr-FAKEPOTENT.webp"
+   "thumb": "/img/art/thumb/gianni-arone-lovebeing-fake-rares-fakepotent-thumb.webp",
+   "alt": "FAKEPOTENT, Fake Rares card by Gianni Arone (LOVEBEING): an empty trading card template titled Potential Pepe"
   },
   {
    "title": "FFFFFIVE",
    "set": "Fake Rares S6 · C40",
    "type": "loop",
-   "src": "/img/art/fakerares/FFFFFIVE.mp4",
-   "poster": "/img/art/fakerares/FFFFFIVE.jpg",
+   "src": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-fffffive.mp4",
+   "poster": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-fffffive.jpg",
    "url": "https://pepe.wtf/artists/LOVEBEING",
-   "thumbPoster": "/img/art/thumb/FFFFFIVE-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-lovebeing-fake-rares-fffffive-thumb.webp",
+   "alt": "FFFFFIVE, Fake Rares card by Gianni Arone (LOVEBEING): a neon blue skeletal hand and face"
   },
   {
    "title": "FAKEMASTERY",
    "set": "Fake Rares S8 · C38",
    "type": "loop",
-   "src": "/img/art/fakerares/FAKEMASTERY.mp4",
-   "poster": "/img/art/fakerares/FAKEMASTERY.jpg",
+   "src": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-fakemastery.mp4",
+   "poster": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-fakemastery.jpg",
    "url": "https://pepe.wtf/artists/LOVEBEING",
-   "thumbPoster": "/img/art/thumb/FAKEMASTERY-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-lovebeing-fake-rares-fakemastery-thumb.webp",
+   "alt": "FAKEMASTERY, Fake Rares card by Gianni Arone (LOVEBEING): a crowded pixel scene reading Master the illusion"
   },
   {
    "title": "FAKETITLE",
    "set": "Fake Rares S9 · C33",
    "type": "loop",
-   "src": "/img/art/fakerares/FAKETITLE.mp4",
-   "poster": "/img/art/fakerares/FAKETITLE.jpg",
+   "src": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-faketitle.mp4",
+   "poster": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-faketitle.jpg",
    "url": "https://pepe.wtf/artists/LOVEBEING",
-   "thumbPoster": "/img/art/thumb/FAKETITLE-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-lovebeing-fake-rares-faketitle-thumb.webp",
+   "alt": "FAKETITLE, Fake Rares card by Gianni Arone (LOVEBEING): an embossed Pepe in a black hat"
   },
   {
    "title": "FAKEDREAM",
    "set": "Fake Rares S11 · C8",
    "type": "image",
-   "src": "/img/art/fakerares/FAKEDREAM.webp",
+   "src": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-fakedream.webp",
    "url": "https://pepe.wtf/artists/LOVEBEING",
-   "thumb": "/img/art/thumb/fr-FAKEDREAM.webp"
+   "thumb": "/img/art/thumb/gianni-arone-lovebeing-fake-rares-fakedream-thumb.webp",
+   "alt": "FAKEDREAM, Fake Rares card by Gianni Arone (LOVEBEING): a green missing-person face reading Have you seen this Pepe in your dreams"
   },
   {
    "title": "BLOODYHARD",
    "set": "Fake Rares S14 · C27",
    "type": "loop",
-   "src": "/img/art/fakerares/BLOODYHARD.mp4",
-   "poster": "/img/art/fakerares/BLOODYHARD.jpg",
+   "src": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-bloodyhard.mp4",
+   "poster": "/img/art/fakerares/gianni-arone-lovebeing-fake-rares-bloodyhard.jpg",
    "url": "https://pepe.wtf/artists/LOVEBEING",
-   "thumbPoster": "/img/art/thumb/BLOODYHARD-p.webp"
+   "thumbPoster": "/img/art/thumb/gianni-arone-lovebeing-fake-rares-bloodyhard-thumb.webp",
+   "alt": "BLOODYHARD, Fake Rares card by Gianni Arone (LOVEBEING): a glitched web page reading POV you are the meme"
   }
  ],
  "giphy": [
@@ -1122,517 +1288,603 @@
    "id": "3o6EhCCmrzRb3tzdG8",
    "title": "",
    "size": 2866,
-   "still": true
+   "still": true,
+   "alt": "YUNG VAPE GOD pixel lettering, GIF by Gianni Arone"
   },
   {
    "id": "3oFzm5VvyoIatEbMKk",
    "title": "",
    "size": 4516,
-   "still": true
+   "still": true,
+   "alt": "Line-drawn face with folded hands, GIF by Gianni Arone"
   },
   {
    "id": "3o7TKAG5rifHNFNYVq",
    "title": "",
    "size": 4832,
-   "still": true
+   "still": true,
+   "alt": "SUP JESUS chat message, GIF by Gianni Arone"
   },
   {
    "id": "l0Iyl2ziKP6t5iKSk",
    "title": "",
    "size": 6742,
-   "still": true
+   "still": true,
+   "alt": "Line drawing of a man reading and smoking, GIF by Gianni Arone"
   },
   {
    "id": "4WFFjmueFMZvlHv4U9",
    "title": "",
    "size": 9536,
-   "still": true
+   "still": true,
+   "alt": "Line-drawn character with heart eyes, GIF by Gianni Arone"
   },
   {
    "id": "qDRBkT2DIMjFV6uoUb",
    "title": "",
    "size": 11024,
-   "still": true
+   "still": true,
+   "alt": "Moving color stripes, GIF by Gianni Arone"
   },
   {
    "id": "3o7TKSLqdmY2VAWVX2",
    "title": "",
    "size": 12292,
-   "still": true
+   "still": true,
+   "alt": "Hand-drawn Vote for love every day, GIF by Gianni Arone"
   },
   {
    "id": "3ohc0ZJB9s5fhqyZyw",
    "title": "",
    "size": 15270,
-   "still": true
+   "still": true,
+   "alt": "Hand-lettered Equal means equal, GIF by Gianni Arone"
   },
   {
    "id": "l0HU7MjAiEuUixTPO",
    "title": "",
    "size": 17748,
-   "still": true
+   "still": true,
+   "alt": "Line figure with raised arms, GIF by Gianni Arone"
   },
   {
    "id": "H34HjLvBkovIMDrMfw",
    "title": "",
    "size": 25622,
-   "still": true
+   "still": true,
+   "alt": "Blue painted figure in a pointed hat, GIF by Gianni Arone"
   },
   {
    "id": "l4FGlqppxpyuIlYIg",
    "title": "",
    "size": 27324,
-   "still": true
+   "still": true,
+   "alt": "Line-drawn walking figure, GIF by Gianni Arone"
   },
   {
    "id": "ef3dEwM3QJ1eiYS2t3",
    "title": "",
    "size": 34068,
-   "still": true
+   "still": true,
+   "alt": "Green and orange scanlines, GIF by Gianni Arone"
   },
   {
    "id": "l0IyduSlTo3MiBkB2",
    "title": "",
    "size": 38064,
-   "still": true
+   "still": true,
+   "alt": "Black silhouette over a sketched outline, GIF by Gianni Arone"
   },
   {
    "id": "r7k7e3zhLQq0k53IUm",
    "title": "",
    "size": 42414,
-   "still": true
+   "still": true,
+   "alt": "Rainbow radial gradient, GIF by Gianni Arone"
   },
   {
    "id": "xTiTne1nXXSSRcWP1C",
    "title": "Vintage Star",
    "size": 42938,
-   "still": true
+   "still": true,
+   "alt": "Marquee-light lettering on black, GIF by Gianni Arone"
   },
   {
    "id": "f5jg3bItjhQROcqtBE",
    "title": "",
    "size": 49522,
-   "still": true
+   "still": true,
+   "alt": "OK! in brushed color, GIF by Gianni Arone"
   },
   {
    "id": "l0Iyghj2K4u9pliuI",
    "title": "",
    "size": 52762,
-   "still": true
+   "still": true,
+   "alt": "LOVEBEING silhouette on red and green, GIF by Gianni Arone"
   },
   {
    "id": "JTtcv3vcvUrmc18ioL",
    "title": "",
    "size": 68068,
-   "still": true
+   "still": true,
+   "alt": "CHEMICAL X lettering on red, GIF by Gianni Arone"
   },
   {
    "id": "gbgoU3v9UzwqxcWzBg",
    "title": "",
    "size": 70068,
-   "still": true
+   "still": true,
+   "alt": "Rainbow gradient dome, GIF by Gianni Arone"
   },
   {
    "id": "cXHyaVDp90IWrnFrcE",
    "title": "",
    "size": 70732,
-   "still": true
+   "still": true,
+   "alt": "MONDAY over a red and teal target, GIF by Gianni Arone"
   },
   {
    "id": "HEpfkUbUAV6Ioi8EQC",
    "title": "",
    "size": 70870,
-   "still": true
+   "still": true,
+   "alt": "Green gradient behind moving lines, GIF by Gianni Arone"
   },
   {
    "id": "gzECgWyfSYGcOYYZq4",
    "title": "",
    "size": 71558,
-   "still": true
+   "still": true,
+   "alt": "Striped scanline pattern, GIF by Gianni Arone"
   },
   {
    "id": "l0MYNRy90Ipb8KNX2",
    "title": "",
    "size": 84794,
-   "still": true
+   "still": true,
+   "alt": "Glowing red solar field, GIF by Gianni Arone"
   },
   {
    "id": "3D1eQbiqgZffcam8aX",
    "title": "",
    "size": 84898,
-   "still": true
+   "still": true,
+   "alt": "DO WORK on a green screen, GIF by Gianni Arone"
   },
   {
    "id": "8BkaZkknQnDQjQhDUK",
    "title": "",
    "size": 85584,
-   "still": true
+   "still": true,
+   "alt": "SUNDAY in green light streaks, GIF by Gianni Arone"
   },
   {
    "id": "KiFKIWjwDlA5RpMVXk",
    "title": "",
    "size": 95724,
-   "still": true
+   "still": true,
+   "alt": "Warped pink and orange portrait, GIF by Gianni Arone"
   },
   {
    "id": "3oEduRkbq71vokZcWI",
    "title": "Awesome Hip Hop",
    "size": 101032,
-   "still": true
+   "still": true,
+   "alt": "Dark geometric crystal figure, GIF by Gianni Arone"
   },
   {
    "id": "l41lPHqtisliLin5e",
    "title": "Awesome Fun",
    "size": 112630,
-   "still": true
+   "still": true,
+   "alt": "MUSIC HAS A SOUL pink particle lettering, GIF by Gianni Arone"
   },
   {
    "id": "l4KhOtQKdwNkE7Xxe",
    "title": "Beauty Blood",
    "size": 112958,
-   "still": true
+   "still": true,
+   "alt": "Black crystal in a tunnel of light, GIF by Gianni Arone"
   },
   {
    "id": "9t2cppVSZjyaukyQ7w",
    "title": "",
    "size": 115836,
-   "still": true
+   "still": true,
+   "alt": "EXPLORE in dark red light, GIF by Gianni Arone"
   },
   {
    "id": "241W2c72KXS6PjcM0Y",
    "title": "",
    "size": 126950,
-   "still": true
+   "still": true,
+   "alt": "WEDNESDAY in neon over a purple grid, GIF by Gianni Arone"
   },
   {
    "id": "l41lKeGquDUGvvNcs",
    "title": "Awesome Fun",
    "size": 127800,
-   "still": true
+   "still": true,
+   "alt": "Spiral ribbed sculpture, GIF by Gianni Arone"
   },
   {
    "id": "scmxLAzMXbr2Z5tqXt",
    "title": "",
    "size": 130876,
-   "still": true
+   "still": true,
+   "alt": "Colored letters in falling columns, GIF by Gianni Arone"
   },
   {
    "id": "xThuW4AlW1ynEH4UfK",
    "title": "",
    "size": 136462,
-   "still": true
+   "still": true,
+   "alt": "Smiling orange blob character, GIF by Gianni Arone"
   },
   {
    "id": "jIw2Jl4bvzQR1WI65h",
    "title": "",
    "size": 161696,
-   "still": true
+   "still": true,
+   "alt": "LOVE inside glowing lips, GIF by Gianni Arone"
   },
   {
    "id": "AexGGzBM65T8AB1mSy",
    "title": "",
    "size": 165030,
-   "still": true
+   "still": true,
+   "alt": "Torn-paper silhouette collage, GIF by Gianni Arone"
   },
   {
    "id": "4jcRA1myEVKNBpKoe9",
    "title": "",
    "size": 173816,
-   "still": true
+   "still": true,
+   "alt": "The word Equity in white serif type, GIF by Gianni Arone"
   },
   {
    "id": "2A8U8Chsj8oR0ta199",
    "title": "",
    "size": 181006,
-   "still": true
+   "still": true,
+   "alt": "Saturday in blue neon script, GIF by Gianni Arone"
   },
   {
    "id": "C9cGbY1bfN4dwG1DCe",
    "title": "",
    "size": 186196,
-   "still": true
+   "still": true,
+   "alt": "Spinning chrome lettering on pink, GIF by Gianni Arone"
   },
   {
    "id": "l41m2Xl2KqSsfnNNC",
    "title": "Awesome Hip Hop",
    "size": 190306,
-   "still": true
+   "still": true,
+   "alt": "Silhouette at DJ decks in colored smoke, GIF by Gianni Arone"
   },
   {
    "id": "Kcb4e31o7Ye5ysxMcr",
    "title": "",
    "size": 196306,
-   "still": true
+   "still": true,
+   "alt": "It's too late, she's gone subtitle glitch, GIF by Gianni Arone"
   },
   {
    "id": "8gRR0tBvKa7k2id05W",
    "title": "",
    "size": 199502,
-   "still": true
+   "still": true,
+   "alt": "MAGIC MAMA star badge, GIF by Gianni Arone"
   },
   {
    "id": "3oEduFZQYSPjwIpLNK",
    "title": "Awesome Fun",
    "size": 199576,
-   "still": true
+   "still": true,
+   "alt": "Pink sound wave column, GIF by Gianni Arone"
   },
   {
    "id": "J4UcxED60R73X3fp4e",
    "title": "",
    "size": 216012,
-   "still": true
+   "still": true,
+   "alt": "LOVE inside blue light rays, GIF by Gianni Arone"
   },
   {
    "id": "kIL872sTNxp8WxAnOs",
    "title": "",
    "size": 217500,
-   "still": true
+   "still": true,
+   "alt": "Green abstract shapes on grey, GIF by Gianni Arone"
   },
   {
    "id": "4gwrGjgj8xLYRZolV2",
    "title": "",
    "size": 234744,
-   "still": true
+   "still": true,
+   "alt": "UR THE BEST in waving stacked type, GIF by Gianni Arone"
   },
   {
    "id": "THyVvVHQLQNaYmh96R",
    "title": "",
    "size": 239354,
-   "still": true
+   "still": true,
+   "alt": "OK doodle face on navy, GIF by Gianni Arone"
   },
   {
    "id": "YWIZ32iTcTrXu3iM9b",
    "title": "",
    "size": 239866,
-   "still": true
+   "still": true,
+   "alt": "THURSDAY in 3D gold type, GIF by Gianni Arone"
   },
   {
    "id": "gj6d6x83NwH1pR904b",
    "title": "",
    "size": 244562,
-   "still": true
+   "still": true,
+   "alt": "LET'S BE RAD brush lettering, GIF by Gianni Arone"
   },
   {
    "id": "l0dKSv9gWYhZNsOmEz",
    "title": "",
    "size": 257194,
-   "still": true
+   "still": true,
+   "alt": "Stone animal sculpture, GIF by Gianni Arone"
   },
   {
    "id": "xT8qBqNynWHvz5chZC",
    "title": "",
    "size": 258716,
-   "still": true
+   "still": true,
+   "alt": "MCBEARD lettering on crumpled grey, GIF by Gianni Arone"
   },
   {
    "id": "2gYa4hN4RAvGXunWUf",
    "title": "",
    "size": 262966,
-   "still": true
+   "still": true,
+   "alt": "WEDNESDAY in glowing stacked letters, GIF by Gianni Arone"
   },
   {
    "id": "YszwhxXQF2GZmNnVYn",
    "title": "",
    "size": 290046,
-   "still": true
+   "still": true,
+   "alt": "STARCHILD lettering in dark sparkle, GIF by Gianni Arone"
   },
   {
    "id": "EgL2PJfOGJPnWfQHyf",
    "title": "",
    "size": 298848,
-   "still": true
+   "still": true,
+   "alt": "DEADDREAM lettering over a teal portrait, GIF by Gianni Arone"
   },
   {
    "id": "Y9ZLmNGD9SUwqxnm90",
    "title": "",
    "size": 302080,
-   "still": true
+   "still": true,
+   "alt": "Shifting multicolor pixels, GIF by Gianni Arone"
   },
   {
    "id": "l2JJwNgJkSOAN4lrO",
    "title": "Weather Taurus",
    "size": 303570,
-   "still": true
+   "still": true,
+   "alt": "Red and blue crystal cluster, GIF by Gianni Arone"
   },
   {
    "id": "3o7WTGm3VnYMV4ywXC",
    "title": "",
    "size": 304860,
-   "still": true
+   "still": true,
+   "alt": "Orange blob figure on blue and purple, GIF by Gianni Arone"
   },
   {
    "id": "26FPskYll09NDo2li",
    "title": "Bad Kids Club",
    "size": 332482,
-   "still": true
+   "still": true,
+   "alt": "Bad Kids Club lettering, GIF by Gianni Arone"
   },
   {
    "id": "HKEzUVo7AubYhafcg0",
    "title": "",
    "size": 340890,
-   "still": true
+   "still": true,
+   "alt": "Dark figure lit in green, GIF by Gianni Arone"
   },
   {
    "id": "XMjnhsbtH0t5m63fE7",
    "title": "",
    "size": 346072,
-   "still": true
+   "still": true,
+   "alt": "MORNIN' SUNSHINE sunburst badge, GIF by Gianni Arone"
   },
   {
    "id": "3oJpy5y8WiBsY3AN8Y",
    "title": "Design Love",
    "size": 349608,
-   "still": true
+   "still": true,
+   "alt": "Low-poly head in profile, GIF by Gianni Arone"
   },
   {
    "id": "igF7sy2RluGprGJJaX",
    "title": "",
    "size": 408566,
-   "still": true
+   "still": true,
+   "alt": "Creators Live Here chrome lettering, GIF by Gianni Arone"
   },
   {
    "id": "l4KidxNDr9fELIWhG",
    "title": "Pink Geometry",
    "size": 498694,
-   "still": true
+   "still": true,
+   "alt": "Gold form among magenta beams, GIF by Gianni Arone"
   },
   {
    "id": "l4xyvg7SDTwVsRVzG",
    "title": "Black And White Woman",
    "size": 520694,
-   "still": true
+   "still": true,
+   "alt": "Black and white low-poly head in profile, GIF by Gianni Arone"
   },
   {
    "id": "ssZhPz3cbU7qgPmvKb",
    "title": "",
    "size": 530530,
-   "still": true
+   "still": true,
+   "alt": "Skeletal figure in a hat at night, GIF by Gianni Arone"
   },
   {
    "id": "sRqU34Gsxbfvo2IKMi",
    "title": "",
    "size": 547400,
-   "still": true
+   "still": true,
+   "alt": "TIMELESS SPACES lettering, GIF by Gianni Arone"
   },
   {
    "id": "fvfRGHw6qz6S6lmFyB",
    "title": "",
    "size": 610610,
-   "still": true
+   "still": true,
+   "alt": "Purple cat character in a bow tie, GIF by Gianni Arone"
   },
   {
    "id": "I0JDLkfpRfWCoz4laD",
    "title": "",
    "size": 639538,
-   "still": true
+   "still": true,
+   "alt": "SAY WHAT in stretched orange type, GIF by Gianni Arone"
   },
   {
    "id": "f1kOattlfKKui4E0aH",
    "title": "",
    "size": 684508,
-   "still": true
+   "still": true,
+   "alt": "Line-drawn head on red, GIF by Gianni Arone"
   },
   {
    "id": "7bR2f6mwPYyhf2m8H9",
    "title": "",
    "size": 710114,
-   "still": true
+   "still": true,
+   "alt": "Kick 'em away tunnel animation, GIF by Gianni Arone"
   },
   {
    "id": "Cfs4oYgUCVYac6dVL9",
    "title": "",
    "size": 761370,
-   "still": true
+   "still": true,
+   "alt": "Black and white glitch portrait, GIF by Gianni Arone"
   },
   {
    "id": "aaLc2eBusNCzyCY31Y",
    "title": "",
    "size": 767728,
-   "still": true
+   "still": true,
+   "alt": "THERAPY neon badge, GIF by Gianni Arone"
   },
   {
    "id": "vmx9xJMUgcrptxgQRS",
    "title": "",
    "size": 782084,
-   "still": true
+   "still": true,
+   "alt": "Hot pink liquid abstract, GIF by Gianni Arone"
   },
   {
    "id": "l4Ki26QTzUOc832iQ",
    "title": "Neo Tokyo New Aesthetic",
    "size": 818646,
-   "still": true
+   "still": true,
+   "alt": "Yellow crystals over a neon grid, GIF by Gianni Arone"
   },
   {
    "id": "S8rJSaeXPZUiFoemNY",
    "title": "",
    "size": 846048,
-   "still": true
+   "still": true,
+   "alt": "Celebrate Black lives every day illustration, GIF by Gianni Arone"
   },
   {
    "id": "JMuTcCsJDLFl6KQH8p",
    "title": "",
    "size": 877236,
-   "still": true
+   "still": true,
+   "alt": "Pixel-art portrait in primary colors, GIF by Gianni Arone"
   },
   {
    "id": "8fgI2EwsQg2oupUXTA",
    "title": "",
    "size": 878970,
-   "still": true
+   "still": true,
+   "alt": "WORK repeated in rainbow type, GIF by Gianni Arone"
   },
   {
    "id": "tAWc2jiQEmGZsgFaGh",
    "title": "",
    "size": 984776,
-   "still": true
+   "still": true,
+   "alt": "Grainy glitch head in profile, GIF by Gianni Arone"
   },
   {
    "id": "Xp5fIYsydREO3WGyab",
    "title": "",
    "size": 1083034,
-   "still": true
+   "still": true,
+   "alt": "Scratched line drawing on black, GIF by Gianni Arone"
   },
   {
    "id": "ygzrYYl1SvWqanUE4J",
    "title": "",
    "size": 1261670,
-   "still": true
+   "still": true,
+   "alt": "FRIDAY in purple type over static, GIF by Gianni Arone"
   },
   {
    "id": "cZa0tXVjnrsbGWSudS",
    "title": "",
    "size": 1326666,
-   "still": true
+   "still": true,
+   "alt": "Mirrored glitch collage, GIF by Gianni Arone"
   },
   {
    "id": "V4PTLgMbdGF1e15wWT",
    "title": "",
    "size": 1363728,
-   "still": true
+   "still": true,
+   "alt": "KINDNESS CREW repeating type, GIF by Gianni Arone"
   },
   {
    "id": "SslcecANB65q54js1F",
    "title": "",
    "size": 1410638,
-   "still": true
+   "still": true,
+   "alt": "CHECK IN ON YOUR FRIENDS cat sign, GIF by Gianni Arone"
   },
   {
    "id": "N0IzvohnYrkfADDzWb",
    "title": "",
    "size": 1530806,
-   "still": true
+   "still": true,
+   "alt": "Glitch portrait of a long-haired woman on red, GIF by Gianni Arone"
   },
   {
    "id": "AhUNVI2vHJ4X9GdSoc",
    "title": "",
    "size": 1534802,
-   "still": true
+   "still": true,
+   "alt": "Halftone face with one green eye, GIF by Gianni Arone"
   },
   {
    "id": "ZCB6PLbniRsJMrf0ei",
    "title": "",
    "size": 1542900,
-   "still": true
+   "still": true,
+   "alt": "Line-drawn dancing figure, GIF by Gianni Arone"
   }
  ],
  "links": {
@@ -1644,99 +1896,118 @@
  },
  "physical": [
   {
-   "thumb": "/img/art/physical/00.webp",
+   "thumb": "/img/art/physical/gianni-arone-pencil-drawing-of-a-face-with-a-wide-bob-haircut-00.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/33DA581F-5CD7-4153-A3E7-AB80404A61D3-TOlGOFpdBnhj50MKBWh1C7xfIeDtcE.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Pencil drawing of a face with a wide bob haircut, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/01.webp",
+   "thumb": "/img/art/physical/gianni-arone-pencil-and-pen-portrait-of-a-face-in-layered-lines-with-blue-01.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/8A8B9D46-6B43-47B9-81BC-2D8985A256F8-iye2wHPyNRWtyJ4JKLOuKEYXny22UF.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Pencil and pen portrait of a face in layered lines with blue accents, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/02.webp",
+   "thumb": "/img/art/physical/gianni-arone-contour-line-portrait-with-yellow-and-blue-pencil-02.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/98FEAFA9-D4B1-489E-A9D6-FE98F649DC05-ZFkN52vN77wCPQDXKs3v4MTUVKhW3A.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Contour line portrait with yellow and blue pencil, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/03.webp",
+   "thumb": "/img/art/physical/gianni-arone-assemblage-of-a-framed-print-bound-with-white-cloth-strips-03.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/B0BBA592-EBB1-4476-B71F-E4FEF15E7B78-kAutQbHj7nEtYfIgyx36RYzAhm5PPH.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Assemblage of a framed print bound with white cloth strips, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/04.webp",
+   "thumb": "/img/art/physical/gianni-arone-pen-contour-drawing-of-a-face-with-flowing-hair-04.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/F4D60346-625F-4C74-9A48-46D3A121B4A0-Li1EMiuwa4JEsvBBzX6AnSNIPtPdhj.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Pen contour drawing of a face with flowing hair, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/05.webp",
+   "thumb": "/img/art/physical/gianni-arone-mixed-media-assemblage-on-a-structures-book-cover-with-a-05.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_0412-TFjzV4JdeLbGfb75mv0fXE8C2AgkX1.jpeg",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Mixed-media assemblage on a Structures book cover with a rabbit, a pen and a carrot, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/06.webp",
+   "thumb": "/img/art/physical/gianni-arone-twig-cross-mounted-on-a-whitewashed-panel-06.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_0419-1go0eiLkuSV5rnxUFsTAWvAiKDXC8F.jpeg",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Twig cross mounted on a whitewashed panel, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/07.webp",
+   "thumb": "/img/art/physical/gianni-arone-black-ink-drawing-of-an-oval-packed-with-patterns-07.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_0430-pV1FyYqdVPG1teu6kufzGgEY2GK4lt.jpeg",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Black ink drawing of an oval packed with patterns, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/08.webp",
+   "thumb": "/img/art/physical/gianni-arone-collage-of-old-photographs-fabric-and-the-words-no-fighting-08.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_0438-RVpuEJExiXu3GrRUojtzaQjW0YLiOK.jpeg",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Collage of old photographs, fabric and the words No fighting, no dying, only dancing, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/09.webp",
+   "thumb": "/img/art/physical/gianni-arone-painting-of-a-dark-head-in-profile-with-blue-flowers-growing-09.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_0457-LoCDDJ0EEC4RvPt8iLEO14eZOGGRbM.jpeg",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Painting of a dark head in profile with blue flowers growing from it, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/10.webp",
+   "thumb": "/img/art/physical/gianni-arone-wall-piece-with-an-embroidered-headdress-tassels-and-a-10.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_0462-QKtZskF7213IOE9cfupW3Iz7rSzeoj.jpeg",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Wall piece with an embroidered headdress, tassels and a painted eye, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/11.webp",
+   "thumb": "/img/art/physical/gianni-arone-painting-of-a-bent-figure-walking-over-a-yellow-hill-11.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_1102-PH3iv2qJlNb4U3RpcibyN3A1POJphY.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Painting of a bent figure walking over a yellow hill, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/12.webp",
+   "thumb": "/img/art/physical/gianni-arone-studio-wall-with-a-hanging-canvas-drawings-and-two-12.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_1376-WwkdfL5NKDGszsYJ6PXQ2IOlyQ6vjB.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Studio wall with a hanging canvas, drawings and two typewriters, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/13.webp",
+   "thumb": "/img/art/physical/gianni-arone-row-of-five-painted-portraits-on-a-cloth-covered-shelf-13.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_1384-Ato6qsWUVJny1FviHDqBtL38D9gIIJ.PNG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Row of five painted portraits on a cloth-covered shelf, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/14.webp",
+   "thumb": "/img/art/physical/gianni-arone-painted-bird-figure-in-blue-and-white-on-a-red-and-turquoise-14.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_1909-D0BJvUZjCopo2pXXxvDSivg6TGo9To.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Painted bird figure in blue and white on a red and turquoise canvas, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/15.webp",
+   "thumb": "/img/art/physical/gianni-arone-dripping-mixed-media-painting-with-a-yellow-tag-dated-oct-2-15.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_1943-fupuSl4bByo3fnbZBOrdJhcnOPdUr3.PNG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Dripping mixed-media painting with a yellow tag dated Oct 2 1947, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/16.webp",
+   "thumb": "/img/art/physical/gianni-arone-painting-of-a-doll-like-face-in-a-yellow-hood-with-pale-blue-16.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_2187-wCmNbyljEn45YY6fpxxXS8nDhVRk81.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Painting of a doll-like face in a yellow hood with pale blue hands, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/17.webp",
+   "thumb": "/img/art/physical/gianni-arone-pencil-portrait-emerging-from-bright-paint-strokes-17.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/IMG_2407-daCO0JXe4XWGiqW3Ujo4mxUYogLOAz.JPG",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Pencil portrait emerging from bright paint strokes, physical artwork by Gianni Arone"
   },
   {
-   "thumb": "/img/art/physical/18.webp",
+   "thumb": "/img/art/physical/gianni-arone-wrapped-stone-and-leather-object-shown-from-the-front-and-18.webp",
    "full": "https://xuaaxyp25lroo6yb.public.blob.vercel-storage.com/VANITY-NPjZlRRieGlthR8IwpnesFUhwj8Yog.png",
-   "tag": "physical"
+   "tag": "physical",
+   "alt": "Wrapped stone and leather object shown from the front and the side, physical artwork by Gianni Arone"
   }
  ]
 }
