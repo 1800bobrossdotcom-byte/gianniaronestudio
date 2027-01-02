@@ -23,6 +23,7 @@
   <script>(function(){var s=null;try{s=new URLSearchParams(location.search).get("skin")}catch(e){}if(s==="irl")s="def";try{if(s==="def"||s==="studio")localStorage.setItem("skin",s);else s=localStorage.getItem("skin")}catch(e){}if(s==="studio")document.documentElement.removeAttribute("data-skin")})();</script>
   <link rel="stylesheet" href="/portfolio.css">
   <link rel="stylesheet" href="/skin-def.css">
+  <link rel="stylesheet" href="/video/timeline.css">
 </head>
 <body>
 <header class="nav">
@@ -41,35 +42,58 @@
 </header>
 
 <main>
-  <section class="hero" style="min-height:0;padding-bottom:40px">
-    <div class="blob b1"></div><div class="blob b3"></div>
-    <div class="wrap" style="grid-template-columns:1fr">
-      <div>
-        <span class="eyebrow blue">Video · vimeo.com/gianniarone</span>
-        <h1>Things that <span class="grad-text">move.</span></h1>
-        <p class="lede" style="margin-top:18px">Spec spots, studio social content, lyric videos, reels and personal work. Most of it animated, edited and sound-designed by me. Pick a filter, click a card, it plays right here.</p>
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:0">
+  <section class="hero cut">
     <div class="wrap">
-      <div class="player reveal" data-vimeo="1071685172" role="button" tabindex="0" aria-label="Play the 2025 reel">
-        <img src="/img/video/gianni-arone-uaa-2025-1071685172.jpg" alt="Gianni Arone 2025 motion design and editing reel">
-        <div class="play"><div class="playbtn">&#9654;</div><div class="lbl">Play the 2025 reel · 2:33</div></div>
-        <div class="meta"><span>UAA 2025 · Unheard</span><span>Social creative reel</span></div>
+      <div class="cut-top">
+        <div>
+          <span class="eyebrow blue">Video · vimeo.com/gianniarone</span>
+          <h1>Things that <span class="grad-text">move.</span></h1>
+          <p class="lede">Spec spots, studio social content, lyric videos, reels and personal work. Most of it animated, edited and sound-designed by me. Drag the timeline, or pick from the list below.</p>
+          <p class="cut-go"><a class="btn primary" id="reel" href="https://vimeo.com/1071685172">&#9654; Play the 2025 reel · 2:33</a></p>
+        </div>
+        <div class="monitor">
+          <a class="monitor-screen" id="mon" href="https://vimeo.com/1071685172"><img id="mon-img" src="/img/video/gianni-arone-uaa-2025-1071685172.jpg" alt="Gianni Arone 2025 motion design and editing reel"><video id="mon-vid" muted loop playsinline preload="none" hidden aria-hidden="true" tabindex="-1"></video></a>
+          <div class="slate"><div class="slate-title" id="mon-title">UAA 2025</div><div class="slate-meta" id="mon-meta">Reel · 2025 · 2:33</div><a class="slate-open" id="mon-open" href="https://vimeo.com/1071685172">&#9654; Play</a></div>
+        </div>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:28px">
-        <a class="btn reveal" href="/video/tourn/">New: Tourn, contemporary footage datamoshed to the beat &rarr;</a>
-        <a class="btn reveal" href="/video/semina/">Semina, a lyric video where every image answers the words &rarr;</a>
-        <a class="btn reveal" href="/video/beyond-measure/">Beyond Measure, cut from declassified files &rarr;</a>
+      <div class="tl" id="tl" hidden>
+        <div class="tl-bar"><button class="tl-play" id="tl-play" type="button">Play</button><span id="tl-sum"></span><span class="tl-key"><span><i></i>Plays here</span><span class="off"><i></i>On Vimeo</span></span></div>
+        <div class="tl-body">
+          <div class="tl-names" id="tl-names" aria-hidden="true"></div>
+          <div class="tl-lanes" id="tl-lanes" role="slider" tabindex="0" aria-label="Timeline of every video, oldest to newest" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1"><div class="tl-head" id="tl-head"></div></div>
+          <div class="tl-years" id="tl-years" aria-hidden="true"></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="tint-blue bordered" style="padding-top:56px">
+  <section class="bordered" style="padding:56px 0">
+    <div class="wrap">
+      <h2 class="cut-h">Latest music videos</h2>
+      <div class="films">
+        <a class="film" href="/video/tourn/" data-film="tourn">
+          <span class="media"><img loading="lazy" decoding="async" src="/video/tourn/poster.jpg" alt="Still from Tourn by Gianni Arone"><video muted loop playsinline preload="none" hidden aria-hidden="true" tabindex="-1"></video></span>
+          <h3>Tourn</h3>
+          <p>Contemporary footage datamoshed to the beat.</p>
+        </a>
+        <a class="film" href="/video/semina/" data-film="semina">
+          <span class="media"><img loading="lazy" decoding="async" src="/video/semina/poster.jpg" alt="Still from Semina by Gianni Arone"><video muted loop playsinline preload="none" hidden aria-hidden="true" tabindex="-1"></video></span>
+          <h3>Semina</h3>
+          <p>A lyric video where every image answers the words.</p>
+        </a>
+        <a class="film" href="/video/beyond-measure/" data-film="beyond-measure">
+          <span class="media"><img loading="lazy" decoding="async" src="/video/beyond-measure/poster.jpg" alt="Still from Beyond Measure by Gianni Arone"><video muted loop playsinline preload="none" hidden aria-hidden="true" tabindex="-1"></video></span>
+          <h3>Beyond Measure</h3>
+          <p>Cut from declassified files.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint-blue bordered vid-lists" style="padding-top:56px">
     <div class="wrap">
       <div class="filters" id="filters" role="tablist"></div>
+      <h2 class="list-h" id="here-h" hidden>Plays here <small></small></h2>
       <div class="vgrid" id="grid" data-static>
         <a class="tile vcard" href="https://vimeo.com/1071685172"><div class="media"><img loading="lazy" decoding="async" src="/img/video/gianni-arone-uaa-2025-1071685172.jpg" alt="UAA 2025, reel by Gianni Arone"><div class="play"><div class="playbtn">&#9654;</div></div><span class="dur">2:33</span></div><div class="body"><div class="meta">Reel · 2025</div><h3>UAA 2025</h3><div class="desc">𝖴𝖭𝗛𝗘𝗔𝗥𝗗 | 𝖴𝖠𝖠</div></div></a>
         <a class="tile vcard" href="https://vimeo.com/1076582945"><div class="media"><img loading="lazy" decoding="async" src="/img/video/gianni-arone-l3harris-recruiting-video-uaa-remix-1076582945.jpg" alt="L3Harris Recruiting Video - UAA Remix (2025), re-edit by Gianni Arone"><div class="play"><div class="playbtn">&#9654;</div></div><span class="dur">0:57</span></div><div class="body"><div class="meta">Spot · 2025</div><h3>L3Harris Recruiting Video - UAA Remix</h3><div class="desc">Song: Mantra</div></div></a>
@@ -133,6 +157,8 @@
         <a class="tile vcard" href="https://vimeo.com/342322612"><div class="media"><img loading="lazy" decoding="async" src="/img/video/gianni-arone-roma-342322612.jpg" alt="ROMA (2019), motion design and editing by Gianni Arone"><div class="play"><div class="playbtn">&#9654;</div></div><span class="dur">0:31</span><span class="badge right white">Vimeo ↗</span></div><div class="body"><div class="meta">Entertainment · 2019</div><h3>ROMA</h3><div class="desc">Edit and Motion for this ROMA movie asset</div></div></a>
         <a class="tile vcard" href="https://vimeo.com/342119435"><div class="media"><img loading="lazy" decoding="async" src="/img/video/gianni-arone-nutcracker-clara-342119435.jpg" alt="Nutcracker Clara (2019), motion design and editing by Gianni Arone"><div class="play"><div class="playbtn">&#9654;</div></div><span class="dur">0:15</span><span class="badge right white">Vimeo ↗</span></div><div class="body"><div class="meta">Entertainment · 2019</div><h3>Nutcracker Clara</h3><div class="desc">Motion and Edit for this Nutcracker movie asset</div></div></a>
       <!-- /static:grid --></div>
+      <h2 class="list-h" id="there-h" hidden>On Vimeo <small></small></h2>
+      <div class="rows" id="rows"></div>
       <p class="muted" id="empty" style="display:none;padding:40px 0;text-align:center">No videos in this set.</p>
     </div>
   </section>
@@ -164,6 +190,7 @@
 </footer>
 
 <script src="/portfolio.js"></script>
+<script src="/video/timeline.js"></script>
 <script>
 (function () {
   var ORDER = ['all', 'reels', 'spots', 'entertainment', 'music', 'art'];
@@ -171,14 +198,26 @@
   var grid = document.getElementById('grid'), filters = document.getElementById('filters'), empty = document.getElementById('empty');
   var videos = [], active = (location.hash || '#all').slice(1);
   if (ORDER.indexOf(active) < 0) active = 'all';
+  var rows = document.getElementById('rows');
+  function head(id, n) { var h = document.getElementById(id); h.hidden = !n; h.querySelector('small').textContent = n; }
+  function row(v) {
+    var a = document.createElement('a'); a.className = 'row'; a.href = v.url; a.target = '_blank'; a.rel = 'noopener';
+    a.innerHTML = '<img loading="lazy" decoding="async" width="96" height="54" src="' + GA.esc(v.thumb || v.remoteThumb) + '" alt="">' +
+      '<div><b>' + GA.esc(v.title) + '</b><span>' + GA.esc(GA.CAT_LABEL[v.category] || v.category) + ' · ' + v.date.slice(0, 4) + '</span></div><span class="len">' + GA.fmtDur(v.duration) + ' ↗</span>';
+    return a;
+  }
   function render() {
-    GA.live(grid); grid.innerHTML = '';
+    GA.live(grid); grid.innerHTML = ''; rows.innerHTML = '';
     var list = videos.filter(function (v) { return active === 'all' || v.category === active; });
+    var here = list.filter(function (v) { return v.embeddable; }), there = list.filter(function (v) { return !v.embeddable; });
     GA.setPlaylist(list);
-    list.forEach(function (v, i) { grid.appendChild(GA.vcard(v, 'd' + (i % 4))); });
+    here.forEach(function (v) { grid.appendChild(GA.vcard(v)); });
+    there.forEach(function (v) { rows.appendChild(row(v)); });
+    grid.classList.toggle('lead', here.length > 1 && (here.length + 3) % 4 === 0); // the first card at double size fills the last row
+    head('here-h', here.length); head('there-h', there.length);
     GA.observeReveals(grid);
     empty.style.display = list.length ? 'none' : 'block';
-    filters.querySelectorAll('button').forEach(function (b) { b.classList.toggle('active', b.dataset.cat === active); });
+    filters.querySelectorAll('button').forEach(function (b) { b.classList.toggle('active', b.dataset.cat === active); b.setAttribute('aria-selected', b.dataset.cat === active); });
   }
   GA.loadVideos().then(function (d) {
     videos = d.videos.slice().sort(function (a, b) {

@@ -9,7 +9,7 @@ Static HTML in `public/`, served by Vercel, with serverless functions in `api/` 
 | Path | What |
 | --- | --- |
 | `/` | Home: hero collage, reel, featured video, art picks, featured sites, album, about |
-| `/video/` | Every video from vimeo.com/gianniarone with filters; playable ones open in an on-page player |
+| `/video/` | Every video from vimeo.com/gianniarone: a monitor and a draggable timeline of every piece at its running time (`video/timeline.js`, `video/timeline.css`), then lists with filters; playable ones open in an on-page player. The silent six-second loops in `video/loops/` are cut from the three music videos, in windows with under three flashes a second |
 | `/video/beyond-measure/` | *Beyond Measure* music video: player, 1080p download, sources. Built by `scripts/beyond-measure/` |
 | `/video/tourn/` | *Tourn* music video from contemporary DVIDS and NASA footage. Built by `scripts/tourn/` |
 | `/video/semina/` | *Semina* lyric video: player, 1080p download, lyrics, sources. Built by `scripts/semina/` |
