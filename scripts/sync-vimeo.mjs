@@ -2,7 +2,7 @@
 /**
  * Refresh public/videos.json and public/img/video/*.jpg from Vimeo.
  *
- *   node scripts/sync-vimeo.mjs            # sync vimeo.com/uaawtf
+ *   node scripts/sync-vimeo.mjs            # sync vimeo.com/gianniarone
  *   VIMEO_USER=someone node scripts/sync-vimeo.mjs
  *
  * Uses Vimeo's public simple API (no token). New videos are added with
@@ -17,7 +17,7 @@ import { readFile, writeFile, mkdir, access, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-const USER = process.env.VIMEO_USER || 'uaawtf';
+const USER = process.env.VIMEO_USER || 'gianniarone';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const JSON_PATH = path.join(root, 'public', 'videos.json');
 const THUMB_DIR = path.join(root, 'public', 'img', 'video');
@@ -46,13 +46,27 @@ async function fetchAll() {
   for (let page = 1; page <= 20; page++) {
     const url = `https://vimeo.com/api/v2/${USER}/videos.json?page=${page}`;
     const res = await fetch(url, { headers: { 'User-Agent': 'gianniaronestudio-sync/1.0' } });
-    if (res.status === 404) break;
+    // the public feed lists only the 60 newest; asking past them is refused
+    if (res.status === 404 || (res.status === 403 && page > 3)) break;
     if (!res.ok) throw new Error(`${url} → HTTP ${res.status}`);
     const data = await res.json();
     if (!Array.isArray(data) || data.length === 0) break;
     out.push(...data);
     if (data.length < 20) break;
     await new Promise(r => setTimeout(r, 800));
+  }
+  return out;
+}
+
+// Videos already on the site that have dropped out of that feed, looked up one at a time.
+// A 404 means the video is really gone; any other failure keeps what we had.
+async function fetchOlder(videos, listed) {
+  const out = [];
+  for (const v of videos.filter(v => !listed.has(v.id))) {
+    const res = await fetch(`https://vimeo.com/api/v2/video/${v.id}.json`, { headers: { 'User-Agent': 'gianniaronestudio-sync/1.0' } });
+    if (res.ok) out.push(...await res.json());
+    else if (res.status !== 404) throw new Error(`video ${v.id} → HTTP ${res.status}`);
+    await new Promise(r => setTimeout(r, 400));
   }
   return out;
 }
@@ -66,6 +80,7 @@ async function main() {
 
   const raw = await fetchAll();
   console.log(`fetched ${raw.length} videos for ${USER}`);
+  raw.push(...await fetchOlder(existing.videos, new Set(raw.map(v => v.id))));
   await mkdir(THUMB_DIR, { recursive: true });
 
   const videos = [];
@@ -102,7 +117,6 @@ async function main() {
       category,
       featured: prev.featured ?? null,
       thumb: (await exists(thumbFile)) ? `/img/video/${path.basename(thumbFile)}` : null,
-      ...(prev.alt ? { alt: prev.alt } : {}),
       remoteThumb: large,
       url: v.url,
     });

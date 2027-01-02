@@ -45,6 +45,7 @@ const art = load('art.json'), vids = load('videos.json'), sites = load('sites.js
 // ── 1. alt text ──
 // Where the Vimeo text names other people's roles, or none, the credit is spelled out here.
 const CREDIT = {
+  1228401790: 'original music, vocals and images by Gianni Arone',
   719934515: 'motion design and editing by Gianni Arone, Nate Makuch and Matthew Wells',
   501878743: 'motion graphics and editing by Gianni Arone and Erick Inestroza',
   501887232: 'motion graphics and editing by Gianni Arone, Matt Wells and Erick Inestroza',
@@ -159,7 +160,7 @@ try {
 
 // ── 4. pages ──
 const page = f => path.join(PUB, f, 'index.html');
-const SAME_AS = ['https://www.mutualart.com/Artist/Gianni-Arone/78D2E9472EF29054', 'https://www.imdb.com/name/nm10975799/', 'https://www.linkedin.com/in/gianni-arone-655238422/', 'https://def.social/@lovebeing', 'https://vimeo.com/uaawtf', 'https://soundcloud.com/v-i-s-i-t-o-r', 'https://www.instagram.com/gianniarone/', 'https://giphy.com/gianniarone', 'https://www.behance.net/gianniarone', 'https://superrare.com/lovebeing', 'https://pepe.wtf/artists/LOVEBEING'];
+const SAME_AS = ['https://www.mutualart.com/Artist/Gianni-Arone/78D2E9472EF29054', 'https://www.imdb.com/name/nm10975799/', 'https://www.linkedin.com/in/gianni-arone-655238422/', 'https://def.social/@lovebeing', 'https://vimeo.com/gianniarone', 'https://soundcloud.com/v-i-s-i-t-o-r', 'https://www.instagram.com/gianniarone/', 'https://giphy.com/gianniarone', 'https://www.behance.net/gianniarone', 'https://superrare.com/lovebeing', 'https://pepe.wtf/artists/LOVEBEING'];
 const person = {
   '@type': 'Person', ...PERSON, name: NAME, givenName: 'Gianni', familyName: 'Arone', alternateName: ['LOVEBEING', 'visitor', 'V1S1T0R'], url: SITE + '/',
   image: { '@type': 'ImageObject', '@id': `${SITE}/#portrait`, contentUrl: SITE + PORTRAIT, url: SITE + PORTRAIT, width: 1500, height: 2000, caption: PORTRAIT_ALT },
